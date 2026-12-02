@@ -10,6 +10,7 @@
 
 > **Quick Access**
 > - **Interactive Bilingual Lookbook (GitHub Pages — English default, 1-click `한국어` switch):** https://hobby-programmer-5000.github.io/textured-gradient-models/
+> - **Fashion Pre-Production Companion Tool (`Chroma Casting Atelier` — upload your own swatches, audit MST 1–10 line-ups, export Agency Brief PDF):** https://hobby-programmer-5000.github.io/casting-atelier/ ([repo](https://github.com/hobby-programmer-5000/casting-atelier))
 > - **Full English Analysis Report (15 Crossref DOIs + CIELAB Tables):** [report.en.md](report.en.md)
 > - **Full Korean Analysis Report (국문 심층 분석 보고서):** [report.md](report.md)
 > - **Structured 20-Model Casting Blueprint JSON:** [research/model_profiles_blueprint.json](research/model_profiles_blueprint.json)
