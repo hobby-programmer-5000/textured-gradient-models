@@ -1,0 +1,7 @@
+# Local scratch drafts & OS files
+report_draft.md
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/

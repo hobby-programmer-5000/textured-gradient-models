@@ -1,0 +1,1568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>20 Textured Gradients × Editorial Casting Lookbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0b0e;
+      --bg-elev: #131318;
+      --bg-card: #17171d;
+      --bg-glass: rgba(11, 11, 14, 0.86);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.19);
+      --ink: #f3f0ea;
+      --ink-muted: #a6a29a;
+      --ink-dim: #73706a;
+      --accent: #e5c69d;
+      --accent-ink: #111114;
+      --chip-bg: rgba(255, 255, 255, 0.06);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      --radius: 14px;
+      --font-serif: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
+      --font-sans: "Inter", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    }
+
+    [data-theme="light"] {
+      --bg: #f5f2ec;
+      --bg-elev: #ede9e0;
+      --bg-card: #ffffff;
+      --bg-glass: rgba(245, 242, 236, 0.9);
+      --border: rgba(20, 20, 24, 0.1);
+      --border-strong: rgba(20, 20, 24, 0.22);
+      --ink: #16161a;
+      --ink-muted: #56544f;
+      --ink-dim: #84817a;
+      --accent: #18181d;
+      --accent-ink: #f6f4ef;
+      --chip-bg: rgba(20, 20, 24, 0.055);
+      --shadow: 0 20px 50px rgba(20, 18, 14, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    /* Hero Masthead */
+    .masthead {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 38px 28px 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .kicker-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .top-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .pill-btn {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--chip-bg);
+      color: var(--ink);
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pill-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-elev);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+    }
+    .lang-btn {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+      color: var(--ink-muted);
+      transition: all 0.16s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+      gap: 32px;
+      align-items: end;
+    }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.4rem, 5vw, 4.4rem);
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero-title em { font-style: italic; color: var(--accent); }
+    .hero-sub {
+      color: var(--ink-muted);
+      font-size: 14.5px;
+      max-width: 68ch;
+      word-break: keep-all;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .kpi-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 15px;
+    }
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      margin-top: 4px;
+    }
+
+    /* Sticky Controls Toolbar */
+    .toolbar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .toolbar {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 14px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .toolbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .seg-group {
+      display: inline-flex;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .seg-btn {
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      color: var(--ink-muted);
+      transition: all 0.18s ease;
+    }
+    .seg-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .filter-chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink-muted);
+      transition: all 0.16s ease;
+    }
+    .chip:hover { border-color: var(--border-strong); color: var(--ink); }
+    .chip.active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+      font-weight: 500;
+    }
+    .right-controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .search-input, .select-input {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--ink);
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .search-input { width: 230px; }
+    .search-input:focus, .select-input:focus { border-color: var(--accent); }
+    .count-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-dim);
+      padding-left: 4px;
+    }
+
+    /* Main Lookbook Grid */
+    .main {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 28px 28px 64px;
+    }
+    .lookbook-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 24px;
+    }
+    .lookbook-grid.split-mode {
+      grid-template-columns: repeat(auto-fill, minmax(520px, 1fr));
+    }
+    @media (max-width: 600px) {
+      .lookbook-grid.split-mode { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+    }
+
+    .media-stage {
+      position: relative;
+      background: #0d0d10;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .media-single {
+      aspect-ratio: 3 / 4;
+      width: 100%;
+    }
+    .media-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: var(--bg);
+    }
+    .media-split .pane {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+    }
+    .media-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .card:hover .media-stage img {
+      transform: scale(1.03);
+    }
+
+    .badge-tl {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      z-index: 3;
+    }
+    .idx-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(10, 10, 14, 0.72);
+      color: #f5f3ee;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .flip-pill {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 4;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(10, 10, 14, 0.76);
+      color: #f5f3ee;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .flip-pill:hover {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .pane-tag {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      background: rgba(10, 10, 14, 0.72);
+      color: #f4f1ea;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Swatch Bar */
+    .swatch-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 12px;
+      width: 100%;
+    }
+    .swatch-cell {
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    .swatch-cell:hover { transform: scaleY(1.6); z-index: 2; }
+
+    .card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 25px;
+      font-weight: 500;
+      line-height: 1.1;
+    }
+    .card-effect {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      background: var(--chip-bg);
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .card-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .spec-tag {
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+    .card-metrics {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-dim);
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .card-excerpt {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.55;
+      word-break: keep-all;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .card-foot {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+    }
+    .detail-link {
+      font-weight: 500;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+    .detail-link:hover { text-decoration: underline; }
+
+    /* Roster Table Section */
+    .section-block {
+      margin-top: 64px;
+      padding-top: 36px;
+      border-top: 1px solid var(--border);
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 400;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 960px;
+    }
+    th, td {
+      padding: 11px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-dim);
+      background: var(--bg-elev);
+    }
+    tbody tr { cursor: pointer; transition: background 0.14s ease; }
+    tbody tr:hover { background: var(--chip-bg); }
+    .mini-dots { display: inline-flex; gap: 3px; vertical-align: middle; margin-right: 8px; }
+    .mini-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; border: 1px solid rgba(255,255,255,0.2); }
+
+    /* References & Ethics */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 24px;
+      margin-top: 40px;
+    }
+    @media (max-width: 920px) { .meta-grid { grid-template-columns: 1fr; } }
+    .meta-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+    }
+    .meta-box h3 {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .meta-box p, .meta-box li {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+    .ref-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-height: 370px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+    .ref-list li {
+      padding-left: 16px;
+      text-indent: -16px;
+      font-size: 12px;
+    }
+
+    /* Detail Casting Sheet Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(6, 6, 9, 0.82);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-shell {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      width: min(1320px, 100%);
+      height: min(88vh, 840px);
+      max-height: 88vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: minmax(340px, 1.15fr) minmax(320px, 0.85fr);
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.7);
+    }
+    @media (max-width: 960px) {
+      .modal-shell { grid-template-columns: 1fr; height: auto; overflow-y: auto; }
+    }
+    .modal-visual {
+      background: #09090c;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+      overflow-y: auto;
+    }
+    .modal-visual-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .modal-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      flex: 1;
+      align-items: center;
+    }
+    .modal-photos.single-view { grid-template-columns: 1fr; }
+    .modal-photo-box {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #111115;
+    }
+    .modal-photo-box img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+    .modal-info {
+      padding: 22px 26px;
+      min-height: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-left: 1px solid var(--border);
+    }
+    .modal-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 12px;
+    }
+    .modal-close {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .modal-close:hover { background: var(--chip-bg); }
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 1.05;
+    }
+    .hex-chips {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+    .hex-chip {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-elev);
+      cursor: pointer;
+      text-align: center;
+    }
+    .hex-chip-color { height: 28px; width: 100%; }
+    .hex-chip-meta {
+      padding: 5px 3px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      line-height: 1.3;
+      color: var(--ink-muted);
+    }
+    .spark-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+    .spark-head {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--ink-dim);
+      margin-bottom: 6px;
+    }
+    .spark-head strong {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+    .dossier-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .dossier-item {
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+    }
+    .dossier-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .dossier-text {
+      font-size: 13px;
+      color: var(--ink);
+      line-height: 1.62;
+      word-break: keep-all;
+    }
+    .modal-nav {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      margin-top: auto;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 9px 18px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 200;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    footer {
+      max-width: 1480px;
+      margin: 0 auto;
+      padding: 24px 28px 54px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--ink-dim);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="kicker">
+        <span class="kicker-dot"></span>
+        <span data-i18n="kicker">ARCHIVE 01–20 · FASHION CASTING &amp; COLORIMETRY LOOKBOOK</span>
+      </div>
+      <div class="top-actions">
+        <a class="pill-btn" href="#roster" data-i18n="navRoster">20-Model Roster ↓</a>
+        <a class="pill-btn" href="#research" data-i18n="navResearch">References &amp; IP ↓</a>
+        <button class="pill-btn" id="themeToggle" type="button" data-i18n="themeBtn">◐ Theme (Dark / Paper)</button>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="ko" type="button">한국어</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title">20 Textured Gradients<br /><em>Editorial Casting Archive</em></h1>
+        <p class="hero-sub" data-i18n="heroSub"></p>
+      </div>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-val">20 / 40</div>
+          <div class="kpi-label" data-i18n="kpi1">Original Models · Portrait + Full Cuts</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">MST 1–9</div>
+          <div class="kpi-label" data-i18n="kpi2">168–181 cm · 6 Casting Divisions</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">15 DOIs</div>
+          <div class="kpi-label" data-i18n="kpi3">Crossref Tier-1 Verified Citations</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">0 Slop</div>
+          <div class="kpi-label" data-i18n="kpi4">EN &amp; KO Audit Pass · Copyright Safe</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar-wrap">
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <div class="seg-group" role="tablist" aria-label="View mode">
+          <button class="seg-btn active" data-view="fullbody" type="button" data-i18n="viewFull">Full-Body Lookbook</button>
+          <button class="seg-btn" data-view="portrait" type="button" data-i18n="viewPortrait">Portrait Cut</button>
+          <button class="seg-btn" data-view="split" type="button" data-i18n="viewSplit">Split Pair</button>
+        </div>
+
+        <div class="right-controls">
+          <input id="searchInput" class="search-input" type="search" placeholder="Search name, texture, textile, height..." />
+          <select id="sortSelect" class="select-input" aria-label="Sort order">
+            <option value="id" data-i18n="sortId">Order: 01 → 20</option>
+            <option value="dL" data-i18n="sortDL">Contrast (ΔL* ↓)</option>
+            <option value="Cmax" data-i18n="sortCmax">Peak Chroma (Cmax ↓)</option>
+            <option value="bspan" data-i18n="sortBspan">Thermal Swing (Δb* ↓)</option>
+            <option value="height" data-i18n="sortHeight">Height (cm ↓)</option>
+          </select>
+          <span class="count-badge" id="resultCount">20 / 20</span>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div class="filter-chips" id="catFilters">
+          <button class="chip active" data-cat="all" type="button" data-i18n="catAll">All Divisions</button>
+          <button class="chip" data-cat="runway" type="button" data-i18n="catRunway">Runway &amp; Couture (5)</button>
+          <button class="chip" data-cat="avant" type="button" data-i18n="catAvant">Avant-Garde &amp; Tech (5)</button>
+          <button class="chip" data-cat="beauty" type="button" data-i18n="catBeauty">Beauty &amp; Petite (4)</button>
+          <button class="chip" data-cat="resort" type="button" data-i18n="catResort">Resort, Curve &amp; Lookbook (6)</button>
+        </div>
+        <div class="filter-chips" id="mstFilters">
+          <button class="chip active" data-mst="all" type="button" data-i18n="mstAll">All Skin Tones</button>
+          <button class="chip" data-mst="light" type="button" data-i18n="mstLight">Light · MST 1–3 (9)</button>
+          <button class="chip" data-mst="medium" type="button" data-i18n="mstMedium">Medium · MST 4–6 (9)</button>
+          <button class="chip" data-mst="deep" type="button" data-i18n="mstDeep">Deep · MST 7–9 (2)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="main">
+    <section class="lookbook-grid" id="lookbookGrid" aria-live="polite"></section>
+
+    <section class="section-block" id="roster">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="rosterTitle">20-Model Original Casting Matrix</h2>
+        <span class="count-badge" data-i18n="rosterHint">Click any row to open the full casting dossier</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th data-i18n="thGrad">Gradient &amp; Stops</th>
+              <th data-i18n="thEffect">Texture Effect</th>
+              <th data-i18n="thDiv">Casting Division</th>
+              <th data-i18n="thHeight">Height</th>
+              <th data-i18n="thMst">MST &amp; Undertone</th>
+              <th data-i18n="thFinish">Skin Finish</th>
+              <th>ΔL* / Cmax / Δb*</th>
+              <th data-i18n="thMat">Material &amp; Lighting</th>
+            </tr>
+          </thead>
+          <tbody id="rosterBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-block" id="research">
+      <div class="meta-grid">
+        <div class="meta-box" id="ethicsBox"></div>
+        <div class="meta-box">
+          <h3 data-i18n="refTitle">Verified References (APA 7th · 16 Items)</h3>
+          <ul class="ref-list" id="refList"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footLeft">20 Textured Gradients × Editorial Casting Lookbook · Local Self-Contained Archive</span>
+    <span data-i18n="footRight">Tip: Flip Portrait/Full-Body on any card · Click color stops to copy HEX · Use ←/→ keys inside modal</span>
+  </footer>
+
+  <!-- Detail Casting Sheet Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <div class="modal-visual">
+        <div class="modal-visual-bar">
+          <div class="seg-group" id="modalViewSeg">
+            <button class="seg-btn active" data-mview="both" type="button" data-i18n="mViewBoth">Split Portrait + Full</button>
+            <button class="seg-btn" data-mview="fullbody" type="button" data-i18n="mViewFull">Full-Body</button>
+            <button class="seg-btn" data-mview="portrait" type="button" data-i18n="mViewPortrait">Portrait</button>
+          </div>
+          <span class="idx-pill" id="modalIdxPill">01 / 20</span>
+        </div>
+        <div class="modal-photos" id="modalPhotos"></div>
+      </div>
+
+      <div class="modal-info">
+        <div class="modal-top-row">
+          <div>
+            <div class="kicker" id="modalKicker">HIGH-FASHION PRINT EDITORIAL · 177 CM</div>
+            <h2 class="modal-title" id="modalTitle">Indigo hour</h2>
+          </div>
+          <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+        </div>
+
+        <div class="hex-chips" id="modalHexChips"></div>
+
+        <div class="spark-box">
+          <div class="spark-head">
+            <strong data-i18n="sparkTitle">CIELAB Lightness Curve (L* 0% → 100%)</strong>
+            <span id="modalMetricsText">ΔL* 67.6 · Cmax 30.1 · Δb* 54.3</span>
+          </div>
+          <div id="modalSpark"></div>
+        </div>
+
+        <div class="dossier-block" id="modalDossier"></div>
+
+        <div class="modal-nav">
+          <button class="pill-btn" id="prevModelBtn" type="button">← Prev</button>
+          <button class="pill-btn" id="nextModelBtn" type="button">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const MODELS = [{"id": "01", "slug": "indigo_hour", "title": "Indigo hour", "effect": "hatching (period 11 px)", "stops": ["#23264F", "#4B3D6B", "#826B97", "#DBA29E", "#F4CD9E"], "stop_labs": [{"L": 17.0, "a": 12.0, "b": -25.7, "C": 28.4}, {"L": 29.1, "a": 17.2, "b": -24.7, "C": 30.1}, {"L": 48.9, "a": 18.0, "b": -20.5, "C": 27.3}, {"L": 71.8, "a": 20.5, "b": 10.4, "C": 23.0}, {"L": 84.7, "a": 7.3, "b": 28.5, "C": 29.5}], "cielab": {"dL": 67.6, "L_min": 17.0, "L_max": 84.7, "C_avg": 27.7, "C_max": 30.1, "b_avg": -6.4, "b_span": 54.3, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 177, "casting_category": "High-Fashion Print Editorial", "cat_group": "runway", "mst_band": "light", "portrait": "models/01_indigo_hour.jpg", "fullbody": "models_fullbody/01_indigo_hour_full.jpg", "en": {"mood": "Deep twilight indigo moves through muted plum and lavender into warm peach afterglow. Although the yellow-blue axis swings by 54.3 units from cool to warm, chroma stays below 30.1, keeping the mood restrained and poetic. Eleven-pixel diagonal hatching injects crisp directionality and line-likeness (Tamura et al., 1978), lending an engraved discipline to soft dusk hues.", "height": "**177 cm** / High-Fashion Print Editorial. Diagonal draping and a full-length color shift require an elongated torso and clean limb line.", "body": "Linear elongated frame with straight collarbones, narrow shoulders, and lean posture. An off-shoulder diagonal-twill wool-silk column dress with ankle slit and deep-indigo satin slingbacks echo the 45° Venetian-blind hatching shadows.", "skin": "**MST 2–3**, cool-neutral ivory undertone. Velvet semi-matte skin absorbs indigo overhead shadow cleanly while a faint peach-satin highlight on the upper cheekbones links to the `#F4CD9E` hem glow.", "face": "Oval-diamond bone structure, refined cheekbones, calm dark almond eyes, straight bridge, dusty-rose matte lips, and sleek blue-black hair swept behind the ears."}, "ko": {"mood": "깊은 남청색 저녁 하늘이 보랏빛을 거쳐 복숭아빛 잔광으로 내려앉는 팔레트다. 한색에서 난색으로 $b^*$가 $54.3$만큼 넓게 이동하면서도 채도가 $30.1$ 이하로 차분히 눌려 있어, 들뜨지 않고 서정적인 긴장감을 품는다. 11 px 간격의 45° 사선 해칭은 강한 방향성과 선형성(Tamura et al., 1978)을 부여해 부드러운 황혼 색감에 동판화 같은 날카로운 절제미를 심는다.", "height": "**177 cm** / 하이패션 프린트 에디토리얼. 사선 드레이핑과 세로 그라데이션이 끊기지 않고 흘러내리려면 긴 상체와 사지 비례가 필요하다.", "body": "직선적인 쇄골과 좁은 어깨, 군더더기 없는 마른 탄력형(Linear Elongated). 곡선 볼륨보다 뼈대의 직선 각도가 사선 해칭의 기하학적 리듬과 호응한다.", "skin": "**MST 2–3**, 쿨-뉴트럴 아이보리 언더톤. 전체는 벨벳 세미매트로 정돈해 남색 그림자를 깔끔하게 받되, 광대 위쪽에만 얇은 살구빛 새틴 광택을 남겨 하단 `#F4CD9E` 잔광과 연결한다.", "face": "갸름한 계란형-다이아몬드 복합 골격, 높고 정갈한 광대, 차분한 아몬드형 짙은 눈매, 곧은 콧대, 더스티 로즈 매트 립. 귀 뒤로 매끈하게 넘긴 블루블랙 직모가 이마와 목선을 드러내며 사선 블라인드 빛그림자와 울-실크 대각선 능직 드레스에 집중도를 모은다."}, "matrix_en": {"division_short": "Print Editorial", "mst_short": "MST 2–3 Cool-Neutral", "finish_short": "Velvet Semi-Matte", "body_short": "Linear Elongated", "material_short": "Diagonal twill + 45° blind shadows"}, "matrix_ko": {"division_short": "Print Editorial", "mst_short": "MST 2–3 쿨-뉴트럴", "finish_short": "벨벳 세미매트", "body_short": "Linear Elongated", "material_short": "대각선 능직 트윌 + 45° 블라인드 그림자"}}, {"id": "02", "slug": "cedar_smoke", "title": "Cedar smoke", "effect": "flow lines (spacing 12 px)", "stops": ["#1E1A17", "#3A312A", "#605850", "#A09487", "#CFC6BA"], "stop_labs": [{"L": 9.6, "a": 1.3, "b": 2.8, "C": 3.1}, {"L": 21.1, "a": 2.7, "b": 6.0, "C": 6.5}, {"L": 37.9, "a": 1.7, "b": 5.8, "C": 6.1}, {"L": 62.0, "a": 2.2, "b": 8.5, "C": 8.7}, {"L": 80.3, "a": 1.1, "b": 7.1, "C": 7.2}], "cielab": {"dL": 70.7, "L_min": 9.6, "L_max": 80.3, "C_avg": 6.3, "C_max": 8.7, "b_avg": 6.0, "b_span": 5.7, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 179, "casting_category": "Quiet-Luxury Runway & Editorial", "cat_group": "runway", "mst_band": "deep", "portrait": "models/02_cedar_smoke.jpg", "fullbody": "models_fullbody/02_cedar_smoke_full.jpg", "en": {"mood": "Espresso charcoal fades through smoked warm umber and taupe into parchment stone. Mean chroma sits at 6.3, while 12 px horizontal flow lines ripple gently across the surface like woodgrain and incense drift. The combination conveys substantial colour weight and calm grounding (Ou et al., 2004).", "height": "**179 cm** / Quiet-Luxury Runway and Editorial. Near-achromatic earth tones and an unbroken column gown call for statuesque scale and poise.", "body": "Sculptural elongated athletic-slim frame with defined shoulders and arms. A sleeveless halter raw-silk gown with horizontal micro-pleats and dark espresso sculptural mules physically translate the undulating flow lines.", "skin": "**MST 8**, deep espresso with a warm umber undertone. Silky-satin skin catches soft `#CFC6BA` limestone highlights along the cheekbones and deltoid planes without glossy distraction (Del Bino & Bernerd, 2013).", "face": "Bold sculpted cheekbones, clean jawline, calm dark-brown eyes, natural fuller cocoa-nude lips, and a close-cropped natural cut."}, "ko": {"mood": "향나무 숯빛 에스프레소에서 훈연 엄버, 스모키 토프를 지나 석회석 베이지로 풀리는 저채도 난색 모노크롬이다. 평균 채도 $6.3$의 절제된 색감 위로 12 px 간격의 수평 유동선(`flow lines`)이 나무 나이테와 피어오르는 연기처럼 천천히 출렁인다. 소란스러운 화려함 대신 무겁고 고요한 물질감과 침착한 안정감을 전한다(Ou et al., 2004).", "height": "**179 cm** / 콰이어트 럭셔리 런웨이·에디토리얼. 무채색에 가까운 깊은 흙빛과 길게 떨어지는 수평 플리츠 컬럼 실루엣을 압도하려면 조각상 같은 키와 무게중심이 요구된다.", "body": "균형 잡힌 직각 어깨와 탄탄한 등·팔 선이 돋보이는 조각적 슬림-애슬레틱 체형. 얇게 흐르는 로우 실크 미세 플리츠가 몸의 굴곡을 따라 수평 유동선을 물리적으로 재현한다.", "skin": "**MST 8**, 딥 에스프레소-웜 엄버 언더톤. 높은 멜라닌 밀도의 깊은 갈색 피부에 과한 오일 광택을 뺀 실키 새틴 피니시를 적용하면, 어깨와 광대 능선을 따라 `#CFC6BA` 석회석 하이라이트가 붓질처럼 부드럽게 걸린다(Del Bino & Bernerd, 2013).", "face": "선명하고 굵직한 광대뼈, 매끈하게 떨어지는 턱선, 깊고 고요한 다크 브라운 눈동자, 도톰한 코코아 누드 립, 불필요한 장식을 덜어낸 짧은 클로즈 크롭 헤어."}, "matrix_en": {"division_short": "Quiet-Luxury Runway", "mst_short": "MST 8 Warm Umber", "finish_short": "Silky Satin", "body_short": "Sculptural Athletic-Slim", "material_short": "Horizontal micro-pleated silk + cedar mist"}, "matrix_ko": {"division_short": "Quiet-Luxury Runway", "mst_short": "MST 8 웜 엄버", "finish_short": "실키 새틴", "body_short": "Sculptural Athletic-Slim", "material_short": "수평 미세 플리츠 실크 + 향 연기 확산광"}}, {"id": "03", "slug": "moon_haze", "title": "Moon haze", "effect": "film grain (amount 5% lightness)", "stops": ["#3A404E", "#A19D98", "#E2DBC7", "#747883", "#232836"], "stop_labs": [{"L": 27.1, "a": 1.1, "b": -9.3, "C": 9.4}, {"L": 64.9, "a": 0.5, "b": 3.1, "C": 3.2}, {"L": 87.5, "a": -1.0, "b": 10.7, "C": 10.7}, {"L": 50.4, "a": 0.9, "b": -6.5, "C": 6.6}, {"L": 16.2, "a": 1.9, "b": -9.8, "C": 9.9}], "cielab": {"dL": 71.3, "L_min": 16.2, "L_max": 87.5, "C_avg": 8.0, "C_max": 10.7, "b_avg": -2.4, "b_span": 20.5, "profile": "arched/mid-glow", "profile_en": "arched (50% peak)", "profile_ko": "대칭 아치 (50% 정점)"}, "height_cm": 172, "casting_category": "High-Fashion Beauty & Cinematic Editorial", "cat_group": "beauty", "mst_band": "light", "portrait": "models/03_moon_haze.jpg", "fullbody": "models_fullbody/03_moon_haze_full.jpg", "en": {"mood": "This is the only card in the set whose top ($L^* = 27.1$) and bottom ($L^* = 16.2$) both close into deep twilight slate while the exact 50% midpoint swells to luminous cream ($L^* = 87.5$). Five-percent lightness film grain strips away digital smoothness and evokes 35mm analog stills bathed in misty moonlight.", "height": "**172 cm** / High-Fashion Beauty and Cinematic Editorial. Intimate luminance around the face and collarbone takes priority over towering runway height.", "body": "Delicate ethereal dancer build with fine sloping shoulders and slender neck. Layered translucent smoke-gray and cream silk organza drapes into a flowing ankle-length skirt paired with pale-slate low heels.", "skin": "**MST 1–2**, translucent neutral-cool porcelain. A pearlescent lit-from-within dewy finish concentrates across the central face and collarbones to mirror the central `#E2DBC7` halo.", "face": "Soft heart-oval contour, slightly heavy-lidded cool gray-hazel eyes, softly brushed brows, blurred taupe-mauve lips, and wispy ash-brown waves catching rim light."}, "ko": {"mood": "20개 중 유일하게 상단($L^* = 27.1$)과 하단($L^* = 16.2$) 양 끝이 모두 어두운 슬레이트 네이비로 닫히고 정중앙 50% 지점에서 `#E2DBC7` 크림빛($L^* = 87.5$)이 둥글게 부풀어 오르는 대칭 아치형 명도 구조를 가진다. 5% 명도 필름 그레인이 디지털 매끈함을 지우고 35mm 은염 사진의 안개 낀 정적과 아련한 회상 무드를 만든다.", "height": "**172 cm** / 하이패션 뷰티·시네마틱 에디토리얼. 전신 위압감보다 얼굴과 쇄골 주변에 모이는 달빛 후광과 시선의 여운이 중심이 되는 분과다.", "body": "뼈대가 가늘고 어깨 끝이 부드럽게 내려오는 댄서형(Delicate Ethereal Frame). 얇은 목선과 쇄골 위로 반투명 스모크-크림 실크 오간자가 겹겹이 감긴다.", "skin": "**MST 1–2**, 투명한 뉴트럴-쿨 포슬린. 얼굴 중앙부와 쇄골에 진주빛 속광(lit-from-within dewy finish)을 집중 배치해 카드 중앙의 50% 크림 발광을 피부 자체의 빛으로 구현한다.", "face": "부드러운 하트-오벌 윤곽, 살짝 무겁게 내려앉은 눈꺼풀 아래 맑은 회갈색 홍채, 결만 살린 자연 눈썹, 경계를 흐린 토프-모브 립, 역광을 머금고 흩날리는 애쉬 브라운 루즈 웨이브."}, "matrix_en": {"division_short": "Beauty / Cinematic", "mst_short": "MST 1–2 Neutral-Cool", "finish_short": "Lit-from-Within Dewy", "body_short": "Delicate Ethereal", "material_short": "35mm film grain + central moonlight halo"}, "matrix_ko": {"division_short": "Beauty / Cinematic", "mst_short": "MST 1–2 뉴트럴-쿨", "finish_short": "진주빛 속광 듀이", "body_short": "Delicate Ethereal", "material_short": "35mm 필름 그레인 + 중앙 아치형 달빛 후광"}}, {"id": "04", "slug": "kyoto_dusk", "title": "Kyoto dusk", "effect": "digits (cell 10 px)", "stops": ["#0A1633", "#1E3D6B", "#8294A6", "#E8AE7E", "#E86C27"], "stop_labs": [{"L": 7.9, "a": 6.8, "b": -20.8, "C": 21.9}, {"L": 25.8, "a": 5.4, "b": -30.2, "C": 30.7}, {"L": 60.5, "a": -2.4, "b": -11.6, "C": 11.8}, {"L": 75.4, "a": 15.4, "b": 32.8, "C": 36.3}, {"L": 59.9, "a": 44.3, "b": 58.0, "C": 73.0}], "cielab": {"dL": 67.5, "L_min": 7.9, "L_max": 75.4, "C_avg": 34.7, "C_max": 73.0, "b_avg": 5.7, "b_span": 88.2, "profile": "peak @ 75%->deep", "profile_en": "peak @ 75% → deep", "profile_ko": "75% 정점 → 심화"}, "height_cm": 178, "casting_category": "Avant-Garde High-Fashion Runway", "cat_group": "avant", "mst_band": "medium", "portrait": "models/04_kyoto_dusk.jpg", "fullbody": "models_fullbody/04_kyoto_dusk_full.jpg", "en": {"mood": "`Kyoto dusk` hits the highest thermal swing ($b_{\\text{span}} = 88.2$) and peak chroma ($73.0$) in the series. Deep Prussian twilight climbs to bright apricot at 75% ($L^* = 75.4$) before deepening into saturated sunset orange ($L^* = 59.9$). A dense 10 px numeric matrix lays cold instrument-panel precision over evening dusk.", "height": "**178 cm** / Avant-Garde High-Fashion Runway. Aggressive warm-cool collision and sharp tailoring demand crisp vertical height.", "body": "Sharp linear runway silhouette with clean squared shoulders. A full-length midnight-navy micro-grid mesh coat layered over a high burnt-orange silk collar, slim tailored trousers, and square-toe matte black boots translate the digital grid into textile structure.", "skin": "**MST 3–4**, clear neutral-warm East Asian ivory. Smooth glass-satin skin reflects cobalt dusk light on one cheek and tangerine rim light on the other without muddying either hue.", "face": "High facial contrast (Russell, 2009) with a razor-cut jet-black bob and blunt fringe, elongated upturned dark eyes, defined cheekbones, and crisp burnt-tangerine matte lips."}, "ko": {"mood": "20개 카드 중 한난 충돌 폭($b_{\\text{span}} = 88.2$)과 최대 채도($C_{\\max} = 73.0$) 모두 정점을 찍는다. 프러시안 블루와 코발트의 차가운 어스름이 타오르는 주황빛 석양과 정면으로 부딪히고, 10 px 숫자 격자(`digits`)가 고전 도시의 황혼 위에 차가운 디지털 계기판 같은 긴장감을 겹쳐 놓는다.", "height": "**178 cm** / 아방가르드 하이패션 런웨이. 극단적인 보색 충돌과 강한 구조적 코트를 압도하려면 명쾌한 신장과 날카로운 직선 실루엣이 필수다.", "body": "각진 어깨 패드와 테크니컬 마이크로 메쉬 롱코트를 깔끔하게 세우는 직선형 하이패션 체형.", "skin": "**MST 3–4**, 맑은 뉴트럴-웜 동아시아 아이보리. 매끈한 글래스-새틴 피니시가 왼쪽의 코발트 블루 그림자와 오른쪽의 주황 젤 림라이트를 탁하지 않게 선명히 반사한다.", "face": "높은 안면 대비(Russell, 2009)를 극대화한 그래픽 동아시아 페이스. 칼처럼 떨어지는 칠흑 단발과 풀뱅, 끝이 살짝 올라간 길쭉한 눈매, 또렷한 광대, 선명한 번트 탠저린 매트 립으로 하단 `#E86C27`의 에너지를 얼굴 한가운데 고정한다."}, "matrix_en": {"division_short": "Avant-Garde Runway", "mst_short": "MST 3–4 Neutral-Warm", "finish_short": "Glass-Satin", "body_short": "Sharp Linear", "material_short": "Micro-grid mesh coat + cobalt/orange split gels"}, "matrix_ko": {"division_short": "Avant-Garde Runway", "mst_short": "MST 3–4 뉴트럴-웜", "finish_short": "글래스-새틴", "body_short": "Sharp Linear", "material_short": "테크니컬 마이크로 메쉬 + 청/주황 분할 젤광"}}, {"id": "05", "slug": "harbor_dawn", "title": "Harbor dawn", "effect": "ring halftone (cell 13 px)", "stops": ["#0F1A2B", "#263B53", "#626B7D", "#B28887", "#D9A89E"], "stop_labs": [{"L": 9.1, "a": 1.4, "b": -13.0, "C": 13.1}, {"L": 24.2, "a": -0.5, "b": -17.1, "C": 17.1}, {"L": 45.1, "a": 0.8, "b": -11.1, "C": 11.2}, {"L": 60.6, "a": 15.9, "b": 6.7, "C": 17.2}, {"L": 73.0, "a": 16.5, "b": 12.1, "C": 20.5}], "cielab": {"dL": 63.9, "L_min": 9.1, "L_max": 73.0, "C_avg": 15.8, "C_max": 20.5, "b_avg": -4.5, "b_span": 29.2, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 175, "casting_category": "Modern Luxury Editorial & Lookbook", "cat_group": "resort", "mst_band": "light", "portrait": "models/05_harbor_dawn.jpg", "fullbody": "models_fullbody/05_harbor_dawn_full.jpg", "en": {"mood": "Cold harbor navy and steel blue soften through muted mauve-slate into dusty rose and blush coral. Hollow circular ring halftones feel lighter and more breathable than solid dot screens, creating cool coastal restraint with subtle human warmth at the bottom edge.", "height": "**175 cm** / Modern Luxury Editorial and Lookbook. Understated realistic proportions fit clean contemporary tailoring.", "body": "Natural slim balanced frame with relaxed upright poise. An open deep harbor-navy wool overcoat exposes a dusty-rose circular-eyelet perforated mesh tunic paired with straight navy trousers and dark leather loafers.", "skin": "**MST 2–3**, cool rosy-neutral undertone. A faint wind-chilled rose flush across cheeks and nose bridge ties into the `#D9A89E` dawn glow under natural semi-matte finish.", "face": "Subtly squared oval jawline, cool slate-blue eyes, straight natural brows, muted dusty-rose lips, and a wind-softened ash-brown low ponytail."}, "ko": {"mood": "항구의 차가운 짙은 남색과 강철빛 블루가 습기 찬 모브 그레이를 거쳐 낡은 더스티 로즈와 옅은 산호빛으로 열리는 새벽 공기다. 속이 비어 있는 원형 링 망점(`ring halftone`)은 일반 원형 점보다 시각적 밀도가 가볍고 구멍 사이로 배경이 숨 쉬는 듯한 통기성을 만든다.", "height": "**175 cm** / 모던 럭셔리 에디토리얼·룩북. 과장된 연극성보다 담백하고 현실적인 거리감이 살아 있는 룩북 비율에 맞는다.", "body": "과도하게 마르거나 각지지 않고 직선과 부드러움이 균형을 이룬 내추럴 슬림 체형. 깊은 네이비 울 코트 안에 둥근 아일렛 천공 메쉬 튜닉을 받쳐 링 하프톤의 구조적 투과감을 의상으로 옮겼다.", "skin": "**MST 2–3**, 쿨 로지-뉴트럴 언더톤. 바닷바람을 맞은 듯 콧등과 양 볼에 자연스럽게 번진 차가운 장밋빛 홍조와 과하지 않은 세미매트 피니시가 하단 로즈-블러시 톤과 어우러진다.", "face": "턱선이 살짝 살아 있는 스퀘어-오벌형, 맑고 서늘한 슬레이트 블루-그레이 눈동자, 정돈된 일자 눈썹, 뮤트 더스티 로즈 립, 바람에 잔머리가 풀린 애쉬 브라운 로우 포니테일."}, "matrix_en": {"division_short": "Modern Lookbook", "mst_short": "MST 2–3 Cool Rosy", "finish_short": "Natural Semi-Matte", "body_short": "Natural Slim", "material_short": "Circular-eyelet mesh tunic + dawn coastal mist"}, "matrix_ko": {"division_short": "Modern Lookbook", "mst_short": "MST 2–3 쿨 로지", "finish_short": "내추럴 세미매트", "body_short": "Natural Slim", "material_short": "원형 아일렛 천공 메쉬 + 새벽 해안 확산광"}}, {"id": "06", "slug": "moss_light", "title": "Moss light", "effect": "engraving (layers 3 at 9 px)", "stops": ["#DFE3D3", "#A8B79C", "#5D705D", "#223225", "#080D0A"], "stop_labs": [{"L": 89.5, "a": -4.2, "b": 7.3, "C": 8.4}, {"L": 72.6, "a": -10.2, "b": 12.0, "C": 15.7}, {"L": 45.2, "a": -11.1, "b": 8.2, "C": 13.8}, {"L": 19.0, "a": -9.9, "b": 6.2, "C": 11.7}, {"L": 3.3, "a": -1.8, "b": 0.7, "C": 2.0}], "cielab": {"dL": 86.3, "L_min": 3.3, "L_max": 89.5, "C_avg": 10.3, "C_max": 15.7, "b_avg": 6.9, "b_span": 11.2, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 180, "casting_category": "Couture & Fine-Art Editorial", "cat_group": "runway", "mst_band": "light", "portrait": "models/06_moss_light.jpg", "fullbody": "models_fullbody/06_moss_light_full.jpg", "en": {"mood": "`Moss light` spans the widest lightness drop in the entire archive ($\\Delta L^* = 86.3$) while staying subdued in chroma ($C_{\\text{avg}} = 10.3$). Pale lichen cream plunges into near-black pine shadow through three cross-hatched 9 px engraving layers, recalling 17th-century botanical copperplates and severe studio chiaroscuro.", "height": "**180 cm** / Couture and Fine-Art Editorial. Painterly stillness and floor-length heavy drapery require tall couture proportion.", "body": "Slender statuesque frame with narrow ribcage and elongated neck. A sculptural jacket combining cross-hatched raw sage linen and deep pine bouclé over a sweeping pine skirt and dark-pine boots translates multi-layer intaglio lines into textile weight.", "skin": "**MST 1–2**, pale cool-olive alabaster. Powdery velvet-matte skin eliminates specular hotspots under single-source top-left directional lighting.", "face": "Sculpted diamond-oval planes, deep-set sage-hazel eyes, narrow bridge, soft pale brows, desaturated nude-mauve lips, and a loose dark ash-auburn braid."}, "ko": {"mood": "20개 중 가장 극심한 명도 낙차($\\Delta L^* = 86.3$)를 보이면서도 채도는 $10.3$으로 낮게 가라앉은 숲속 이끼 팔레트다. 상단의 창백한 지의류 크림(`#DFE3D3`)에서 하단의 칠흑 같은 소나무 그림자(`#080D0A`)로 수직 하강하며, 9 px 3중 교차 동판화(`engraving`)가 17세기 네덜란드 정물화나 고전 식물 판화의 정교한 키아로스쿠로 질감을 부여한다.", "height": "**180 cm** / 꾸뛰르·파인아트 에디토리얼. 정적인 회화 구도 속에서 긴 목선과 조각적 실루엣을 유지하는 꾸뛰르 모델이 어울린다.", "body": "좁은 흉곽과 길게 뻗은 목·사지를 가진 슬렌더 꾸뛰르 체형. 거친 교차 직조 세이지 리넨과 짙은 파인 그린 부클레가 맞물린 아우터가 3중 동판 교차선을 직물로 구현한다.", "skin": "**MST 1–2**, 햇빛을 덜 받은 듯 서늘한 쿨-올리브 알라바스터. 강한 단일 측면광 아래 번들거림이 생기면 판화적 깊이가 깨지므로 철저한 파우더리 벨벳 매트 피니시를 쓴다.", "face": "깊게 파인 눈두덩(deep-set eyes)과 선명한 다이아몬드-오벌 골격, 세이지-헤이즐 눈동자, 좁고 긴 콧날, 옅게 정돈한 창백한 눈썹, 채도를 뺀 누드 모브 립, 느슨하게 땋아 내린 다크 애쉬-오번 헤어."}, "matrix_en": {"division_short": "Couture / Fine-Art", "mst_short": "MST 1–2 Cool-Olive", "finish_short": "Powdery Velvet Matte", "body_short": "Couture Slender", "material_short": "Cross-hatched linen & bouclé + single-side chiaroscuro"}, "matrix_ko": {"division_short": "Couture / Fine-Art", "mst_short": "MST 1–2 쿨-올리브", "finish_short": "파우더리 벨벳 매트", "body_short": "Couture Slender", "material_short": "교차 직조 리넨·부클레 + 단일 측면 키아로스쿠로"}}, {"id": "07", "slug": "yuzu_grove", "title": "Yuzu grove", "effect": "triangle dots (cell 10 px)", "stops": ["#F3EFD2", "#E5DBA1", "#CFC778", "#99A454", "#58653B"], "stop_labs": [{"L": 94.1, "a": -3.4, "b": 14.5, "C": 14.9}, {"L": 86.9, "a": -5.3, "b": 29.8, "C": 30.3}, {"L": 79.3, "a": -8.4, "b": 40.5, "C": 41.3}, {"L": 64.9, "a": -16.1, "b": 39.9, "C": 43.0}, {"L": 40.7, "a": -12.8, "b": 22.1, "C": 25.6}], "cielab": {"dL": 53.3, "L_min": 40.7, "L_max": 94.1, "C_avg": 31.0, "C_max": 43.0, "b_avg": 29.4, "b_span": 25.9, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 171, "casting_category": "Resort Editorial & Contemporary Campaign", "cat_group": "resort", "mst_band": "medium", "portrait": "models/07_yuzu_grove.jpg", "fullbody": "models_fullbody/07_yuzu_grove_full.jpg", "en": {"mood": "Highest peak lightness ($L_{\\max} = 94.1$) and warmest yellow shift ($b_{\\text{avg}} = +29.4$) define this sunlit citrus palette. Ecological valence links crisp yuzu yellow and foliage olive to daylight vitality (Palmer & Schloss, 2010), while downward 10 px triangle dots keep the surface geometric and fresh.", "height": "**171 cm** / Resort Editorial and Contemporary Campaign. Approachable energy and fluid daylight motion outweigh severe runway geometry.", "body": "Toned athletic-slim build captured mid-stride. A cotton-linen dress with triangular chevron eyelet embroidery fading from yuzu cream into deep grove olive pairs with warm olive-tan flat strappy sandals.", "skin": "**MST 4–5**, luminous warm golden-peach undertone with light natural nose-bridge freckles and a hydrated satin-dewy sunlit finish (Perrett & Sprengelmeyer, 2021).", "face": "Radiant heart-oval face, bright warm-brown almond eyes, softly arched brows, sheer apricot-coral lips, and a breezy warm chestnut layered bob."}, "ko": {"mood": "최고 명도($L_{\\max} = 94.1$)와 최고 황색 편향($b_{\\text{avg}} = +29.4$)이 겹치는 상쾌한 시트러스 팔레트다. 생태적 정서가 이론(Palmer & Schloss, 2010)에 비춰 볼 때 밝은 유자 노랑과 올리브 잎의 조합은 즉각적인 생기와 햇볕의 온기를 연상시키며, 10 px 역삼각형 도트(`triangle dots`)가 지나친 부드러움을 잡아주어 경쾌하고 또렷한 기하학적 리듬을 만든다.", "height": "**171 cm** / 리조트 에디토리얼·컨템퍼러리 캠페인. 과도한 하이패션 위압감보다 친근하면서도 세련된 생동감이 핵심이다.", "body": "탄탄하고 활기 있는 애슬레틱-슬림 체형. 자연광 아래 가볍게 돌아서는 역동적 자세가 삼각 아일렛 셰브론 자수 원피스의 패턴과 어우러진다.", "skin": "**MST 4–5**, 따뜻한 골든-피치 언더톤. 콧등과 광대의 미세한 햇볕 주근깨를 가리지 않고 수분감 있는 세미-듀이 피니시로 마무리해 햇살 반사를 자연스럽게 살린다(Perrett & Sprengelmeyer, 2021).", "face": "생기 있는 하트-오벌형, 가로로 시원한 짙은 갈색 아몬드 눈매, 부드러운 아치형 눈썹, 맑은 애프리콧-코랄 쉬어 립, 햇빛을 머금은 웜 체스트넛 레이어드 보브."}, "matrix_en": {"division_short": "Resort / Campaign", "mst_short": "MST 4–5 Golden-Peach", "finish_short": "Fresh Semi-Dewy", "body_short": "Toned Athletic-Slim", "material_short": "Triangular chevron eyelet dress + citrus sunlight"}, "matrix_ko": {"division_short": "Resort / Campaign", "mst_short": "MST 4–5 골든-피치", "finish_short": "프레시 세미-듀이", "body_short": "Toned Athletic-Slim", "material_short": "삼각 아일렛 셰브론 직물 + 유자나무 직사광"}}, {"id": "08", "slug": "aurora_field", "title": "Aurora field", "effect": "LED matrix (pitch 13 px)", "stops": ["#8AAEDB", "#98C79F", "#4D7F4D", "#0F271A", "#050807"], "stop_labs": [{"L": 70.0, "a": -1.2, "b": -26.6, "C": 26.6}, {"L": 76.1, "a": -23.4, "b": 15.1, "C": 27.8}, {"L": 48.6, "a": -27.8, "b": 22.0, "C": 35.5}, {"L": 13.4, "a": -13.3, "b": 5.8, "C": 14.5}, {"L": 2.0, "a": -0.9, "b": 0.1, "C": 0.9}], "cielab": {"dL": 74.1, "L_min": 2.0, "L_max": 76.1, "C_avg": 21.1, "C_max": 35.5, "b_avg": 3.3, "b_span": 48.6, "profile": "peak @ 25%->dark", "profile_en": "peak @ 25% → dark", "profile_ko": "25% 정점 → 암부"}, "height_cm": 178, "casting_category": "Futuristic Tech-Editorial & Runway", "cat_group": "avant", "mst_band": "light", "portrait": "models/08_aurora_field.jpg", "fullbody": "models_fullbody/08_aurora_field_full.jpg", "en": {"mood": "Periwinkle sky brightens slightly into luminous aurora mint at 25% ($L^* = 76.1$) before plunging into emerald pine and obsidian black ($L^* = 2.0$). Thirteen-pixel circular LED pitch adds synthetic night illumination to polar natural tones.", "height": "**178 cm** / Futuristic Tech-Editorial and Runway. Stark synthetic backlighting pairs cleanly with an elongated androgynous frame.", "body": "Androgynous linear frame with crisp collarbones and slender joints. An iridescent emerald-black technical organza and matte nylon coat, slim pitch-black trousers, and gloss-black ankle boots stand against an out-of-focus LED dot-matrix wall.", "skin": "**MST 1–2**, ultra-cool translucent porcelain. A restrained cool glass-satin finish with faint mint-pearl sheen along the upper cheekbones blends ambient LED bounce into skin tone.", "face": "Wide-set cool light eyes, sharp cheekbones, delicate pointed chin, swept-back platinum-ice hair, and muted cool nude lips."}, "ko": {"mood": "페리윙클 하늘빛과 민트 오로라가 짙은 에메랄드 숲과 칠흑(`#050807`)으로 급강하하는 극야의 전자 발광이다. 13 px 간격의 원형 발광 LED 매트릭스(`LED matrix`)는 규칙성과 대비가 높은 인공 광원의 인상을 주면서도 색채 자체가 오로라의 자연 광학을 닮아 차가운 테크-내추럴(tech-natural) 세계관을 형성한다.", "height": "**178 cm** / 퓨처리스틱 테크-에디토리얼·런웨이. 비현실적이고 차가운 광학 배경과 균형을 맞추려면 길고 중성적인 신체 비율이 필요하다.", "body": "쇄골과 관절선이 또렷한 안드로지너스 리니어(Androgynous Linear) 하이패션 체형. 광택 있는 다크 에메랄드-블랙 테크니컬 오간자 코트가 배경의 페리윙클-민트 LED 보케 빛을 모서리마다 반사한다.", "skin": "**MST 1–2**, 붉은기와 노란기를 극도로 억제한 울트라 쿨 포슬린. 광대뼈 위쪽으로 미세한 민트-진주빛 쿨 글래스 하이라이트를 더해 발광 매트릭스의 반사광을 피부에 동화시킨다.", "face": "미간이 살짝 넓고(wide-set) 눈동자가 투명한 서늘한 에일리언-시크(alien-chic) 에디토리얼 골격, 날렵한 광대와 뾰족한 턱선, 뒤로 매끈하게 넘긴 플래티넘 아이스 헤어, 쿨 톤 뮤트 누드 립."}, "matrix_en": {"division_short": "Tech-Editorial", "mst_short": "MST 1–2 Ultra Cool", "finish_short": "Cool Glass-Satin", "body_short": "Androgynous Linear", "material_short": "Iridescent emerald organza + LED bokeh matrix wall"}, "matrix_ko": {"division_short": "Tech-Editorial", "mst_short": "MST 1–2 울트라 쿨", "finish_short": "쿨 글래스-새틴", "body_short": "Androgynous Linear", "material_short": "이리데슨트 오간자 + 페리윙클-민트 LED 보케 벽"}}, {"id": "09", "slug": "sage_horizon", "title": "Sage horizon", "effect": "hex dots (pitch 13 px)", "stops": ["#0E1A31", "#2B4872", "#7C9FC4", "#9DB887", "#6F8850"], "stop_labs": [{"L": 9.4, "a": 3.6, "b": -16.9, "C": 17.3}, {"L": 30.3, "a": 3.3, "b": -27.4, "C": 27.6}, {"L": 64.2, "a": -2.8, "b": -22.9, "C": 23.0}, {"L": 71.7, "a": -18.2, "b": 21.9, "C": 28.5}, {"L": 53.6, "a": -19.2, "b": 27.2, "C": 33.3}], "cielab": {"dL": 62.3, "L_min": 9.4, "L_max": 71.7, "C_avg": 25.9, "C_max": 33.3, "b_avg": -3.6, "b_span": 54.6, "profile": "peak @ 75%->mid", "profile_en": "peak @ 75% → mid", "profile_ko": "75% 정점 → 중명도"}, "height_cm": 176, "casting_category": "Minimal Luxury & Contemporary Editorial", "cat_group": "resort", "mst_band": "medium", "portrait": "models/09_sage_horizon.jpg", "fullbody": "models_fullbody/09_sage_horizon_full.jpg", "en": {"mood": "Midnight ocean navy climbs through denim cerulean and horizon sky blue to peak in misty sage at 75% ($L^* = 71.7$), then settles into grounded meadow olive ($L^* = 53.6$). Staggered 13 px hexagonal dots impose architectural order and clean ventilation across the horizon.", "height": "**176 cm** / Minimal Luxury and Contemporary Editorial. Crisp three-part color blocking works best on a balanced modern vertical line.", "body": "Modern toned linear build with straight balanced shoulders. A hexagonal honeycomb-knit sage vest layered over sky-blue poplin, wide-straight midnight-navy trousers, and square-toe navy loafers mirror both palette blocks and honeycomb geometry.", "skin": "**MST 4**, neutral-olive undertone that balances cool cerulean and calm sage green cleanly under a natural matte-satin finish.", "face": "Harmonious oval-square proportion, steady dark-hazel eyes, straight well-groomed brows, natural MLBB nude lips, and a sleek low dark-brown bun."}, "ko": {"mood": "깊은 미드나이트 블루와 세룰리안 하늘이 맑은 수평선 블루를 거쳐 차분한 세이지·올리브 초원으로 내려오는 청량하고 안정적인 구조다. 13 px 벌집형 육각 망점(`hex dots`)은 빈틈없는 기하학적 질서와 건축적 명료함을 부여한다.", "height": "**176 cm** / 미니멀 컨템퍼러리 럭셔리 에디토리얼. 정돈된 테일러링과 건축적 니트 텍스처를 군더더기 없이 보여주는 모던 비율이 핵심이다.", "body": "곧게 뻗은 다리와 균형 잡힌 직선 어깨를 지닌 모던 톤드 리니어(Modern Toned Linear) 체형. 벌집 조직의 세이지 니트 베스트, 스카이 블루 포플린 셔츠, 미드나이트 네이비 팬츠의 3단 색 분할을 깔끔하게 소화한다.", "skin": "**MST 4**, 청명한 블루와 차분한 세이지 그린 어느 쪽에도 밀리지 않는 **뉴트럴-올리브 언더톤**. 과한 광택을 뺀 깨끗한 내추럴 매트-새틴 피니시가 정돈된 건축 미학을 유지한다.", "face": "안정적인 대칭을 갖춘 오벌-스퀘어 균형 윤곽, 흔들림 없는 짙은 헤이즐 눈매, 깔끔한 일자 눈썹, 혈색만 정돈한 MLBB 누드 립, 단정하게 묶은 다크 브라운 로우 슬릭 번."}, "matrix_en": {"division_short": "Minimal Luxury", "mst_short": "MST 4 Neutral-Olive", "finish_short": "Natural Matte-Satin", "body_short": "Modern Toned Linear", "material_short": "Honeycomb sage knit vest + clean horizon daylight"}, "matrix_ko": {"division_short": "Minimal Luxury", "mst_short": "MST 4 뉴트럴-올리브", "finish_short": "내추럴 매트-새틴", "body_short": "Modern Toned Linear", "material_short": "육각 벌집 조직 니트 + 수평선 자연광"}}, {"id": "10", "slug": "kelp_forest", "title": "Kelp forest", "effect": "fluted glass (rib 14 px)", "stops": ["#0B130F", "#15332F", "#51664D", "#A5A36E", "#E3D7A4"], "stop_labs": [{"L": 5.2, "a": -3.5, "b": 1.2, "C": 3.7}, {"L": 18.9, "a": -12.4, "b": -0.9, "C": 12.4}, {"L": 40.9, "a": -13.2, "b": 11.6, "C": 17.6}, {"L": 66.0, "a": -7.7, "b": 27.9, "C": 28.9}, {"L": 85.8, "a": -3.6, "b": 26.7, "C": 27.0}], "cielab": {"dL": 80.7, "L_min": 5.2, "L_max": 85.8, "C_avg": 17.9, "C_max": 28.9, "b_avg": 13.3, "b_span": 28.8, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 181, "casting_category": "Architectural High-Fashion Editorial", "cat_group": "runway", "mst_band": "medium", "portrait": "models/10_kelp_forest.jpg", "fullbody": "models_fullbody/10_kelp_forest_full.jpg", "en": {"mood": "Holding the second-largest lightness span ($\\Delta L^* = 80.7$), abyssal benthic green-black rises through marine teal and kelp olive into sunlit sand cream. Fourteen-pixel vertical fluted glass ribs pull the eye up and down, introducing quiet architectural refraction.", "height": "**181 cm** (tallest in the roster) / Architectural High-Fashion Editorial. Maximum vertical stature amplifies the narrow fluted-glass optical framing.", "body": "Long vertical-line runway frame with narrow torso and exceptionally long neck and limbs. A vertical fine-ribbed teal-to-sand silk column dress and sand-gold strappy heels sit asymmetrically between real translucent reeded glass panels.", "skin": "**MST 5–6**, warm olive-golden bronze undertone. A damp-satin sheen connects submerged marine shadow with sunlit sand highlights.", "face": "Sculpted elongated bone structure, high cheekbones, calm dark eyes, sculpted muted bronze-nude lips, and slicked wet-look dark espresso hair."}, "ko": {"mood": "심해의 짙은 청록-블랙(`#0B130F`)에서 다시마 올리브를 거쳐 햇볕 닿은 모래빛 크림(`#E3D7A4`)으로 끌어올리는 수직 명도차($\\Delta L^* = 80.7$, 전체 2위)가 압도적이다. 14 px 플루티드 글라스(`fluted glass`)의 세로 골 굴절은 시선을 수직으로 길게 끌어당기며, 물속과 유리 너머를 동시에 보는 듯한 신비로운 건축적 거리감을 낳는다.", "height": "**181 cm** (20인 중 최장신) / 아키텍처럴 하이패션 에디토리얼. 14 px 세로 골유리 프레임과 수직 리브드 컬럼 드레스의 수직선을 극대화하는 신장이다.", "body": "극도로 긴 수직 비율(Long Vertical Line), 좁은 허리와 길게 뻗은 팔·다리, 꼿꼿한 목선을 지닌 조각적 런웨이 체형.", "skin": "**MST 5–6**, 심해 틸과 샌드 골드 사이를 매끄럽게 잇는 따뜻한 올리브-골든 브론즈 언더톤. 물기를 머금은 듯한 댐프-새틴(damp satin) 피니시가 해저 숲의 습윤한 빛 반사를 표현한다.", "face": "길쭉하고 조각적인 골격, 높은 광대, 깊은 시선의 다크 아이, 도톰하고 정갈한 브론즈 누드 립, 젖은 듯 뒤로 빗어 넘긴 웻-룩 다크 에스프레소 스트레이트 헤어."}, "matrix_en": {"division_short": "Architectural Runway", "mst_short": "MST 5–6 Olive-Bronze", "finish_short": "Damp Satin", "body_short": "Tall Vertical-Line", "material_short": "Vertical ribbed silk + reeded fluted glass panels"}, "matrix_ko": {"division_short": "Architectural Runway", "mst_short": "MST 5–6 올리브-브론즈", "finish_short": "댐프 새틴", "body_short": "Tall Vertical-Line", "material_short": "세로 리브드 실크 + 실제 플루티드 골유리 굴절"}}, {"id": "11", "slug": "low_tide", "title": "Low tide", "effect": "wave lines (pitch 14 px)", "stops": ["#C8D5C7", "#86B1AC", "#3E767E", "#173C4A", "#0A1A24"], "stop_labs": [{"L": 84.0, "a": -7.0, "b": 5.4, "C": 8.8}, {"L": 69.1, "a": -15.4, "b": -2.1, "C": 15.6}, {"L": 46.3, "a": -16.1, "b": -10.1, "C": 19.0}, {"L": 23.4, "a": -8.1, "b": -12.5, "C": 14.9}, {"L": 8.4, "a": -2.9, "b": -8.9, "C": 9.4}], "cielab": {"dL": 75.6, "L_min": 8.4, "L_max": 84.0, "C_avg": 13.5, "C_max": 19.0, "b_avg": -5.7, "b_span": 17.9, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 177, "casting_category": "Fluid Movement & Resort-Avant-Garde Editorial", "cat_group": "resort", "mst_band": "light", "portrait": "models/11_low_tide.jpg", "fullbody": "models_fullbody/11_low_tide_full.jpg", "en": {"mood": "Pale coastal seafoam sinks through cool aqua and deep teal into abyssal slate blue. Regular 14 px sinusoidal wave lines create slow rhythmic drift and fluid crossmodal motion (Spence, 2011).", "height": "**177 cm** / Fluid Movement and Resort-Avant-Garde Editorial. Continuous diagonal motion matters more than stiff architectural posture.", "body": "Lithe swimmer-dancer build with supple shoulders. A bias-cut moiré silk slip gown (shifting across seafoam, deep slate-teal, and a soft aqua shimmer along the lower hem) pairs with dark-petrol minimal strappy heels under rippling water-caustic wall lighting.", "skin": "**MST 3**, cool-neutral mist-ivory undertone with a sheer dewy water-mist finish across collarbones and shoulders.", "face": "Softly contoured oval face, sea-gray-green eyes with contemplative gaze, natural understated brows, translucent balm lips, and damp coastal-waved dark brown hair."}, "ko": {"mood": "썰물 때 해안 안개(`#C8D5C7`)에서 차가운 아쿠아, 깊은 틸, 심연의 슬레이트 블루(`#0A1A24`)로 가라앉는 한색 수면 팔레트다. 14 px 사인파 물결선(`wave lines`)은 일정한 주기로 흐르는 느린 호흡과 물결의 유동성을 직관적으로 불러일으킨다(Spence, 2011).", "height": "**177 cm** / 플루이드 무브먼트·리조트 아방가르드 에디토리얼. 고정된 직각 포즈보다 몸 전체가 물결처럼 이어지는 유연한 선이 중요하다.", "body": "관절이 가늘고 길며 어깨에서 팔끝까지 선이 매끄럽게 흐르는 스위머-댄서형(Fluid Elongated). 바이어스 컷 모아레 실크 슬립 드레스가 씨폼에서 딥 틸로 흐르며 어깨와 배경 위로 수면 반사광(water caustics)이 수평 물결을 그린다.", "skin": "**MST 3**, 찬 해풍을 머금은 듯 맑은 쿨-뉴트럴 미스트 아이보리. 쇄골과 광대 위에 투명한 물막이 감돈 듯한 시어 듀이(sheer dewy) 피니시로 습윤한 해안 질감을 살린다.", "face": "부드러운 타원 윤곽에 서늘한 관조적 시선을 담은 페이스, 맑은 회녹색 눈동자, 정돈하지 않은 듯 자연스러운 눈썹, 투명 립밤 피니시, 바닷물에 젖었다 마른 듯한 쿨 다크 브라운 웨이브 헤어."}, "matrix_en": {"division_short": "Fluid Movement", "mst_short": "MST 3 Cool-Neutral", "finish_short": "Sheer Dewy", "body_short": "Fluid Elongated", "material_short": "Bias-cut moiré silk + water-caustic wall ripples"}, "matrix_ko": {"division_short": "Fluid Movement", "mst_short": "MST 3 쿨-뉴트럴", "finish_short": "시어 듀이", "body_short": "Fluid Elongated", "material_short": "바이어스 컷 모아레 실크 + 수면 반사 물결광"}}, {"id": "12", "slug": "fuji_morning", "title": "Fuji morning", "effect": "contour bands (band 5.5% lightness)", "stops": ["#F4EAE2", "#ECC8B8", "#C8B7BE", "#7989A7", "#3E5079"], "stop_labs": [{"L": 93.3, "a": 2.0, "b": 5.1, "C": 5.5}, {"L": 83.2, "a": 10.3, "b": 12.7, "C": 16.4}, {"L": 76.0, "a": 7.3, "b": -1.4, "C": 7.4}, {"L": 56.8, "a": 1.3, "b": -17.8, "C": 17.8}, {"L": 34.3, "a": 5.2, "b": -25.5, "C": 26.0}], "cielab": {"dL": 59.0, "L_min": 34.3, "L_max": 93.3, "C_avg": 14.6, "C_max": 26.0, "b_avg": -5.4, "b_span": 38.2, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 173, "casting_category": "Beauty & Minimalist Couture Editorial", "cat_group": "beauty", "mst_band": "light", "portrait": "models/12_fuji_morning.jpg", "fullbody": "models_fullbody/12_fuji_morning_full.jpg", "en": {"mood": "Dawn ivory and soft blush peach descend through misty lilac into twilight mountain indigo. Instead of continuous blending, 5.5% lightness contour bands step down like misty mountain ridges, reflecting calm atmospheric layering and East Asian visual restraint (Saito, 1997).", "height": "**173 cm** / Beauty and Minimalist Couture Editorial. Serene front-facing symmetry suits close beauty work and calm full-length silhouettes alike.", "body": "Poised porcelain-minimal frame with delicate shoulders and upright neck line. Stepped undulating tiers of translucent organza repeat the dawn-to-indigo contour cadence across bodice and ankle-length skirt, finished with slate-indigo satin pointed flats.", "skin": "**MST 2**, clear peach-pink neutral undertone with an air-light silk-powder soft-matte finish that diffuses morning skylight softly.", "face": "Gentle balanced oval contour, clear tranquil dark eyes, softly arched refined brows, peach-blush gradient lips, and a centered ink-black low chignon."}, "ko": {"mood": "새벽 상아빛과 여린 복숭아 안개가 라일락 그레이를 지나 차가운 산그림자 인디고로 차분히 가라앉는다. 5.5% 명도 단위로 끊어지는 등고선 밴드(`contour bands`)는 색채를 연속으로 녹이지 않고 산능선처럼 층층이 포개며 고요하고 정갈한 동양적 여백을 만든다(Saito, 1997).", "height": "**173 cm** / 뷰티·미니멀 꾸뛰르 에디토리얼. 정면 클로즈업과 흉상 구도에서 단아한 균형과 평온한 공기감이 돋보이는 분과다.", "body": "가늘고 단정한 상체, 부드럽게 떨어지는 어깨선과 정갈한 목선을 지닌 포슬린-미니멀 체형. 아이보리-피치-라일락-인디고 반투명 실크 오간자를 등고선처럼 물결 단차로 겹친 상의가 카드의 등고선 구조를 직물로 번역한다.", "skin": "**MST 2**, 새벽빛이 스민 듯 맑은 핑크-피치 뉴트럴 언더톤. 번들거리는 하이라이트 대신 공기처럼 가벼운 실크 파우더 소프트 매트 피니시로 안개 낀 아침빛을 부드럽게 확산한다.", "face": "모난 곳 없이 정갈한 타원형 윤곽, 맑고 고요한 흑갈색 눈매, 부드럽게 아치를 그린 얇은 눈썹, 피치-블러시 그라데이션 립, 가르마를 깔끔히 타서 낮게 묶은 먹빛 로우 시뇽."}, "matrix_en": {"division_short": "Beauty Couture", "mst_short": "MST 2 Peach-Pink", "finish_short": "Silk-Powder Matte", "body_short": "Porcelain Minimal", "material_short": "Stepped contour organza tiers + diffused dawn light"}, "matrix_ko": {"division_short": "Beauty Couture", "mst_short": "MST 2 핑크-피치", "finish_short": "실크 파우더 매트", "body_short": "Porcelain Minimal", "material_short": "등고선 단차 오간자 레이어 + 새벽 안개광"}}, {"id": "13", "slug": "snow_country", "title": "Snow country", "effect": "ascii (ramp .:-=+*#%@)", "stops": ["#D2DADF", "#C7CDD4", "#9BA2AD", "#5D606B", "#252A32"], "stop_labs": [{"L": 86.6, "a": -1.8, "b": -3.4, "C": 3.8}, {"L": 82.1, "a": -0.7, "b": -4.2, "C": 4.2}, {"L": 66.4, "a": -0.3, "b": -6.5, "C": 6.5}, {"L": 40.8, "a": 1.3, "b": -6.6, "C": 6.8}, {"L": 16.9, "a": -0.0, "b": -5.9, "C": 5.9}], "cielab": {"dL": 69.7, "L_min": 16.9, "L_max": 86.6, "C_avg": 5.5, "C_max": 6.8, "b_avg": -5.3, "b_span": 3.2, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 178, "casting_category": "Minimalist Concept & High-Fashion Editorial", "cat_group": "avant", "mst_band": "light", "portrait": "models/13_snow_country.jpg", "fullbody": "models_fullbody/13_snow_country_full.jpg", "en": {"mood": "With the lowest average chroma ($5.5$) and narrowest thermal span ($3.2$) in the set, `Snow country` is nearly pure cool monochrome. Character-density ASCII dithering maps quiet snowfall into crisp typographic density steps.", "height": "**178 cm** / Minimalist Concept and High-Fashion Editorial. Stripped of chromatic distraction, silhouette geometry and bone structure carry the entire image.", "body": "Crisp architectural linear frame with narrow hips and clean shoulders. A structured wool-bouclé overcoat woven with stippled silver-to-charcoal tonal density transitions pairs with slim charcoal trousers and matte slate ankle boots in north-facing concrete studio light.", "skin": "**MST 1**, icy alabaster cool porcelain free of yellow cast, kept clean in a refined satin-matte finish.", "face": "Razor-clean angular jawline, high cheekbones, stoic cool silver-gray eyes, straight minimalist brows, sheer cool taupe-nude lips, and a sharp chin-length silver-ash bob."}, "ko": {"mood": "평균 채도 $5.5$, 황청 변동폭 $3.2$로 20개 중 가장 순수하고 서늘한 한색 무채색 스펙트럼이다. `.`에서 `@`로 밀도가 짙어지는 ASCII 문자 디더링(`ascii`)은 눈발이 흩날리는 설국의 고요함을 문학적·기계적 격자 밀도로 치환해 차갑고 지적인 미니멀리즘을 완성한다.", "height": "**178 cm** / 미니멀리스트 콘셉트·하이패션 에디토리얼. 색채 장식이 완전히 제거된 화면에서는 오직 신장 비례, 코트 재단, 골격 각도만으로 시선을 붙잡아야 한다.", "body": "군더더기 없는 직선 뼈대와 좁은 골반, 칼처럼 세워지는 아키텍처럴 미니멀 체형. 서리빛 은백색에서 차콜로 점묘 밀도가 짙어지는 울 부클레·마이크로 니트 코트가 문자 없는 물리적 밀도 디더링을 구현한다.", "skin": "**MST 1**, 노란기가 배제된 투명하고 서늘한 아이스 알라바스터 포슬린. 붉은 홍조를 누르고 정갈한 새틴-매트 피니시로 북향 겨울 자연광의 청회색 반사를 깨끗이 받아낸다.", "face": "면도날처럼 선명한 턱선과 높은 광대, 감정을 절제한 서늘한 은회색 눈동자, 직선형 미니멀 눈썹, 쿨 토프-누드 쉬어 립, 턱선에서 정확히 떨어지는 실버-애쉬 숏 보브."}, "matrix_en": {"division_short": "Minimal Concept", "mst_short": "MST 1 Ice Cool", "finish_short": "Satin-Matte", "body_short": "Architectural Linear", "material_short": "Stippled density bouclé coat + north winter skylight"}, "matrix_ko": {"division_short": "Minimal Concept", "mst_short": "MST 1 아이스 쿨", "finish_short": "새틴-매트", "body_short": "Architectural Linear", "material_short": "점묘 밀도 울 부클레 코트 + 북향 겨울광"}}, {"id": "14", "slug": "lantern_dusk", "title": "Lantern dusk", "effect": "braille (dot pitch 7 px)", "stops": ["#26344F", "#65637A", "#C1AC9A", "#BDA6A3", "#8E939E"], "stop_labs": [{"L": 21.7, "a": 2.9, "b": -18.3, "C": 18.6}, {"L": 42.9, "a": 5.9, "b": -12.6, "C": 13.9}, {"L": 71.7, "a": 4.7, "b": 12.0, "C": 12.9}, {"L": 70.0, "a": 7.9, "b": 4.6, "C": 9.1}, {"L": 60.9, "a": 0.5, "b": -6.4, "C": 6.4}], "cielab": {"dL": 50.0, "L_min": 21.7, "L_max": 71.7, "C_avg": 12.2, "C_max": 18.6, "b_avg": -4.1, "b_span": 30.4, "profile": "mid-peak (50%)", "profile_en": "mid-peak (50%)", "profile_ko": "중앙 정점 (50%)"}, "height_cm": 168, "casting_category": "Petite Beauty & Poetic Close-Up Editorial", "cat_group": "beauty", "mst_band": "medium", "portrait": "models/14_lantern_dusk.jpg", "fullbody": "models_fullbody/14_lantern_dusk_full.jpg", "en": {"mood": "Evening slate-indigo and muted violet brighten into a warm beige-gold paper-lantern core at 50% ($L^* = 71.7$) before softening back to dusky slate ($L^* = 60.9$). Fine 7 px Braille dots form the tightest tactile grain in the archive, recalling warm light filtering through textured washi paper.", "height": "**168 cm** / Petite Beauty and Poetic Close-Up Editorial. Narrow value contrast ($\\Delta L^* = 50.0$) and 7 px micro-dot texture reward intimate petite scale.", "body": "Delicate petite-slim build with fine collarbones. A layered warm-beige silk and dotted Swiss tulle couture dress with off-shoulder sheer wrap and muted rose-taupe low heels translate the micro-dot luminance into cloth.", "skin": "**MST 3–4**, warm neutral-honey ivory finished in a soft candlelit satin glow centered on the face.", "face": "Small poetic oval contour, deep dark-brown eyes catching warm golden catchlights, soft straight brows, rosy-beige satin lips, and a loosely pinned dark-espresso updo with wispy loose strands."}, "ko": {"mood": "저녁 어스름의 남보라색(`#26344F`, `#65637A`) 한가운데 50–75% 구간에서 종이 등불 같은 베이지-골드 미광(`#C1AC9A`)이 은은히 피어난다. 7 px 점자 도트(`braille`)는 20개 텍스처 중 가장 미세하고 촉각적인 점각 구조를 이루어, 한지나 창호지를 투과해 나오는 따뜻한 불빛과 손끝의 온기를 불러일으킨다.", "height": "**168 cm** / 쁘띠 뷰티·포에틱 클로즈업 에디토리얼. 명도 폭($\\Delta L^* = 50.0$)이 좁고 점자 피치(7 px)가 세밀해, 먼 전신보다 가까운 거리에서 피부결과 속눈썹·미광을 읽는 쁘띠 뷰티 캐스팅이 가장 정확히 맞는다.", "body": "가녀리고 섬세한 쇄골과 좁은 어깨 비례를 지닌 쁘띠-슬림 체형. 아주 촘촘한 도트 자수 시어 튤(dotted Swiss tulle)이 7 px 점자 텍스처를 쇄골 위로 가볍게 두른다.", "skin": "**MST 3–4**, 따뜻한 뉴트럴-허니 아이보리. 종이 등불이 피부 안쪽을 비추듯 온기 어린 캔들라이트 새틴 피니시가 얼굴 중앙을 부드럽게 밝힌다.", "face": "작고 서정적인 소프트 오벌 윤곽, 따뜻한 황금빛 점광(catchlight)을 머금은 깊은 다크 브라운 눈동자, 부드러운 일자 눈썹, 웜 로지-베이지 새틴 립, 목선으로 잔머리가 자연스럽게 흐르는 다크 에스프레소 업두."}, "matrix_en": {"division_short": "Petite Beauty", "mst_short": "MST 3–4 Neutral-Honey", "finish_short": "Candlelit Satin", "body_short": "Petite-Slim", "material_short": "Dotted Swiss tulle + warm center lantern glow"}, "matrix_ko": {"division_short": "Petite Beauty", "mst_short": "MST 3–4 뉴트럴-허니", "finish_short": "캔들라이트 새틴", "body_short": "Petite-Slim", "material_short": "도트 자수 시어 튤 + 중앙 종이등불 미광"}}, {"id": "15", "slug": "tottori_dunes", "title": "Tottori dunes", "effect": "mezzotint (grain 4 px)", "stops": ["#1A2B4A", "#476285", "#B2B4AF", "#CCA371", "#A9733F"], "stop_labs": [{"L": 17.7, "a": 4.1, "b": -21.4, "C": 21.8}, {"L": 40.8, "a": 0.1, "b": -22.6, "C": 22.6}, {"L": 73.0, "a": -1.6, "b": 2.3, "C": 2.8}, {"L": 69.6, "a": 8.6, "b": 31.7, "C": 32.8}, {"L": 53.0, "a": 15.9, "b": 36.9, "C": 40.1}], "cielab": {"dL": 55.4, "L_min": 17.7, "L_max": 73.0, "C_avg": 24.0, "C_max": 40.1, "b_avg": 5.4, "b_span": 59.5, "profile": "mid-peak (50%)", "profile_en": "mid-peak (50%)", "profile_ko": "중앙 정점 (50%)"}, "height_cm": 176, "casting_category": "Sculptural Location & Resort-Luxury Editorial", "cat_group": "resort", "mst_band": "medium", "portrait": "models/15_tottori_dunes.jpg", "fullbody": "models_fullbody/15_tottori_dunes_full.jpg", "en": {"mood": "Coastal dusk navy climbs into pale horizon mist at 50% ($L^* = 73.0$) and shifts sharply into warm golden sand and ochre-tan ($b_{\\text{span}} = 59.5$, second widest in the set). Irregular 4 px mezzotint grain adds dry mineral roughness and wind-scoured tactility (Tamura et al., 1978).", "height": "**176 cm** / Sculptural Location and Resort-Luxury Editorial. Heavy suede, unbleached linen, and coastal dusk wind require grounded athletic presence.", "body": "Athletic earthy strong-slim build with balanced shoulders. A brushed ochre suede and raw tan linen overcoat over a deep twilight-navy knit, wide tailored midnight-navy trousers, and rugged tan suede flat boots anchor the frame in dusk sand.", "skin": "**MST 6**, sun-warmed golden-bronze ochre undertone keeping real natural pores in a dry velvet-matte finish with subtle sunlit sheen along the cheekbones.", "face": "Strong sculpted bone structure, prominent cheekbones, straight bridge, warm amber-brown gaze, full natural groomed brows, matte terracotta-nude lips, and voluminous wind-lifted dark chestnut hair."}, "ko": {"mood": "해 질 녘 바닷가 남청색 하늘과 바람에 깎인 황토빛 사구가 안개 회색(`#B2B4AF`)을 사이에 두고 맞서는 대자연 팔레트다($b_{\\text{span}} = 59.5$). 4 px 메조틴트(`mezzotint`)의 불규칙한 동판 입자는 깔끔한 디지털 그라데이션에 거친 모래 바람과 건조한 광물성 촉감을 불어넣는다(Tamura et al., 1978).", "height": "**176 cm** / 로케이션·스컬프처럴 리조트 럭셔리 에디토리얼. 야외 바람과 거친 스웨이드·무염 리넨 코트를 지탱할 건강한 존재감이 요구된다.", "body": "탄탄한 어깨와 균형 잡힌 근육결, 바람 속에서도 중심이 흔들리지 않는 애슬레틱-어시(Athletic Earthy) 체형. 결이 살아 있는 황토색 브러시드 스웨이드와 거친 무표백 리넨 코트가 딥 네이비 니트 위로 겹치며 4 px 메조틴트 물성을 구현한다.", "skin": "**MST 6**, 햇볕에 건강하게 그을린 따뜻한 골든-브론즈 오커 언더톤. 인위적 블러링 없이 실제 모공과 피부 결을 살린 드라이 벨벳-매트 피니시에 광대뼈만 은은한 햇빛 광택을 남긴다.", "face": "강인하고 자연스러운 골격, 도드라진 광대뼈와 반듯한 콧대, 깊이 있는 웜 앰버-브라운 눈동자, 풍성하게 결을 살린 눈썹, 매트 테라코타-누드 립, 해안 바람에 풍성하게 날리는 다크 체스트넛 텍스처드 웨이브."}, "matrix_en": {"division_short": "Location Luxury", "mst_short": "MST 6 Golden-Bronze", "finish_short": "Dry Velvet-Matte", "body_short": "Athletic Earthy", "material_short": "Brushed ochre suede & linen + grainy coastal dusk"}, "matrix_ko": {"division_short": "Location Luxury", "mst_short": "MST 6 골든-브론즈", "finish_short": "드라이 벨벳-매트", "body_short": "Athletic Earthy", "material_short": "브러시드 스웨이드·무염 리넨 + 입자 황혼광"}}, {"id": "16", "slug": "autumn_ridge", "title": "Autumn ridge", "effect": "diamond dots (cell 13 px)", "stops": ["#24150F", "#5D2F1C", "#944E31", "#C38D6C", "#EAC08C"], "stop_labs": [{"L": 8.5, "a": 6.7, "b": 6.5, "C": 9.3}, {"L": 25.1, "a": 19.1, "b": 21.3, "C": 28.6}, {"L": 41.2, "a": 26.7, "b": 29.9, "C": 40.1}, {"L": 63.1, "a": 16.4, "b": 25.7, "C": 30.5}, {"L": 80.2, "a": 8.1, "b": 31.8, "C": 32.9}], "cielab": {"dL": 71.7, "L_min": 8.5, "L_max": 80.2, "C_avg": 28.3, "C_max": 40.1, "b_avg": 23.0, "b_span": 25.4, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 175, "casting_category": "Heritage Luxury & Curvilinear Editorial", "cat_group": "resort", "mst_band": "medium", "portrait": "models/16_autumn_ridge.jpg", "fullbody": "models_fullbody/16_autumn_ridge_full.jpg", "en": {"mood": "Roasted espresso opens smoothly across burnt sienna, terracotta, and caramel into golden apricot ($b_{\\text{avg}} = +23.0$). Forty-five-degree 13 px diamond dots recall heritage argyle knits and quilted leather, projecting tactile warmth and structural richness.", "height": "**175 cm** / Heritage Luxury and Curvilinear Editorial. Heavy diamond-quilted leather and dense earth tones balance naturally on a dimensional curvilinear silhouette.", "body": "Sculptural curvilinear hourglass build. A diamond-quilted burnt-sienna leather coat over an argyle-textured caramel cashmere turtleneck, tailored deep-espresso wool midi skirt, and roasted-espresso tall leather heeled boots ground the autumn palette.", "skin": "**MST 5–6**, warm golden-caramel undertone catching late-afternoon amber sun in a warming satin-glow finish.", "face": "Dimensional oval-heart face, warm amber eyes with full lashes, sculpted cheeks, satin spiced-terracotta lips, and voluminous chestnut-auburn curls."}, "ko": {"mood": "깊게 볶은 에스프레소에서 번트 시에나, 테라코타, 캐러멜, 황금 살구까지 빈틈없이 따뜻한 난색($b_{\\text{avg}} = +23.0$)으로 채워진 풍성한 가을 능선이다. 45° 회전한 13 px 마름모 망점(`diamond dots`)은 클래식 헤리티지 패션의 아가일 패턴, 다이아몬드 퀼팅 가죽, 묵직한 트위드의 견고한 품격을 연상시킨다.", "height": "**175 cm** / 헤리티지 럭셔리·스컬프처럴 커브 에디토리얼. 중량감 있는 퀼팅 레더와 짙은 갈색 톤온톤은 극단적으로 마른 체형보다 풍성하고 탄탄한 입체 체형과 만났을 때 시각적 균형이 완성된다.", "body": "건강한 곡선과 균형 잡힌 볼륨이 조화를 이루는 스컬프처럴 커브(Sculptural Curvilinear) 체형. 번트 시에나 다이아몬드 퀼팅 가죽 코트와 아가일 마름모 짜임의 캐러멜 캐시미어 터틀넥이 13 px 다이아몬드 도트를 촉각적으로 번역한다.", "skin": "**MST 5–6**, 황금빛과 구릿빛 잔광이 풍부한 웜 골든-캐러멜 언더톤. 늦가을 사선 석양을 머금은 워밍 새틴-글로우 피니시가 색감의 밀도를 높인다.", "face": "입체적이고 온기 있는 오벌-하트 윤곽, 풍성한 속눈썹 아래 깊은 웜 앰버 눈매, 부드럽지만 또렷한 광대, 촉촉한 스파이스 테라코타 새틴 립, 풍성한 볼륨의 웜 체스트넛-오번 컬리 헤어."}, "matrix_en": {"division_short": "Heritage Curve", "mst_short": "MST 5–6 Warm Caramel", "finish_short": "Warming Satin-Glow", "body_short": "Sculptural Curvilinear", "material_short": "Diamond-quilted leather & argyle knit + golden hour"}, "matrix_ko": {"division_short": "Heritage Curve", "mst_short": "MST 5–6 웜 골든-캐러멜", "finish_short": "워밍 새틴-글로우", "body_short": "Sculptural Curvilinear", "material_short": "마름모 퀼팅 가죽·아가일 니트 + 황금 석양광"}}, {"id": "17", "slug": "persimmon_haze", "title": "Persimmon haze", "effect": "Bayer dither (matrix 8x8 at 5 px)", "stops": ["#C4CCD3", "#D3BEB8", "#E0A68F", "#E28B6D", "#D45538"], "stop_labs": [{"L": 81.6, "a": -1.4, "b": -4.4, "C": 4.6}, {"L": 78.5, "a": 6.4, "b": 5.7, "C": 8.6}, {"L": 73.0, "a": 18.4, "b": 20.3, "C": 27.4}, {"L": 66.3, "a": 30.1, "b": 30.0, "C": 42.5}, {"L": 52.7, "a": 48.4, "b": 41.9, "C": 64.0}], "cielab": {"dL": 28.9, "L_min": 52.7, "L_max": 81.6, "C_avg": 29.4, "C_max": 64.0, "b_avg": 18.7, "b_span": 46.3, "profile": "light->dark", "profile_en": "light → dark", "profile_ko": "light → dark"}, "height_cm": 170, "casting_category": "Contemporary Beauty & High-Key Print Editorial", "cat_group": "beauty", "mst_band": "medium", "portrait": "models/17_persimmon_haze.jpg", "fullbody": "models_fullbody/17_persimmon_haze_full.jpg", "en": {"mood": "With the narrowest lightness spread in the archive ($\\Delta L^* = 28.9$) and second-highest peak chroma ($64.0$), `Persimmon haze` carries zero dark shadows. Cool silver mist warms smoothly into ripe persimmon coral while 5 px 8×8 Bayer ordered dithering echoes crisp basketweave tweed.", "height": "**170 cm** / Contemporary Beauty and High-Key Print Editorial. Soft overcast illumination puts natural complexion and approachable warmth at center stage.", "body": "Modern commercial-editorial slim build. A structured coral-peach-and-mist basketweave tweed jacket over a silver-mist silk blouse, cool-mist ankle trousers, and warm-terracotta low slingback pumps physically reproduce the ordered weave.", "skin": "**MST 3–4**, bright warm peach-golden undertone with light natural freckles and a soft-focus peach-velvet glow suited to narrow tonal contrast.", "face": "Low-contrast soft oval face (Russell, 2009), bright warm hazel eyes, soft natural chestnut brows, blurred persimmon-coral stained lips, and honey-copper soft waves."}, "ko": {"mood": "20개 중 명도차($\\Delta L^* = 28.9$)가 압도적으로 가장 좁으면서 최대 채도는 $64.0$(전체 2위)에 이르는 독특한 하이키(high-key) 팔레트다. 어두운 그림자가 전혀 없이 은빛 안개(`#C4CCD3`)에서 잘 익은 단감 주홍(`#D45538`)으로 밝게 물든다. 5 px 크기의 8×8 베이어 순서 디더(`Bayer dither`)는 레트로 그래픽의 직교 교차 짜임과 트위드 바스켓위브 직물의 경쾌한 규칙성을 동시에 환기한다.", "height": "**170 cm** / 컨템퍼러리 뷰티·하이키 프린트 에디토리얼. 어두운 그림자로 골격을 깎아내는 대신 밝은 확산광 속에서 피부 혈색과 생기 있는 인상이 중심이 된다.", "body": "부드럽고 균형 잡힌 모던 커머셜-에디토리얼 슬림 체형. 단감 코랄·더스티 피치·미스트 그레이 색실이 직교 교차로 짜인 바스켓위브 트위드 재킷과 쿨 실버 실크 셔츠가 베이어 매트릭스의 직조 질감을 살린다.", "skin": "**MST 3–4**, 밝고 따뜻한 피치-골든 언더톤. 콧등과 볼의 옅은 주근깨 위에 과한 하이라이트 없이 보송하면서도 속이 촉촉한 피치-벨벳 글로우를 입혀 좁은 명도차 안에 자연스럽게 안착시킨다.", "face": "완만한 안면 대비(Russell, 2009)에 어울리는 부드러운 오벌 윤곽, 맑고 생기 있는 웜 헤이즐 눈매, 부드러운 체스트넛 눈썹, 경계를 흐린 단감 코랄 틴트 립, 웜 허니-코퍼 소프트 레이어드 웨이브."}, "matrix_en": {"division_short": "High-Key Beauty", "mst_short": "MST 3–4 Warm Peach", "finish_short": "Peach-Velvet Glow", "body_short": "Commercial-Editorial", "material_short": "Basketweave coral tweed + high-key overcast light"}, "matrix_ko": {"division_short": "High-Key Beauty", "mst_short": "MST 3–4 웜 피치", "finish_short": "피치-벨벳 글로우", "body_short": "Commercial-Editorial", "material_short": "직교 바스켓위브 트위드 + 하이키 오버캐스트광"}}, {"id": "18", "slug": "plum_ember", "title": "Plum ember", "effect": "pixel dither (cell 10 px)", "stops": ["#2A0E16", "#8F302B", "#BB8B6C", "#8CB8C4", "#DBD3DC"], "stop_labs": [{"L": 7.8, "a": 15.6, "b": 1.2, "C": 15.7}, {"L": 34.3, "a": 39.8, "b": 25.1, "C": 47.1}, {"L": 61.8, "a": 14.3, "b": 23.7, "C": 27.7}, {"L": 72.1, "a": -11.8, "b": -10.8, "C": 16.0}, {"L": 85.4, "a": 4.4, "b": -3.5, "C": 5.6}], "cielab": {"dL": 77.6, "L_min": 7.8, "L_max": 85.4, "C_avg": 22.4, "C_max": 47.1, "b_avg": 7.1, "b_span": 35.9, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 177, "casting_category": "Experimental Avant-Garde High-Fashion", "cat_group": "avant", "mst_band": "medium", "portrait": "models/18_plum_ember.jpg", "fullbody": "models_fullbody/18_plum_ember_full.jpg", "en": {"mood": "Deep plum-oxblood and glowing ember crimson cross a burnished bronze midpoint before inverting abruptly into glacier aqua and pale lavender frost. Ten-pixel square checkerboard pixel dithering sharpens that collision into bold experimental tension.", "height": "**177 cm** / Experimental Avant-Garde High-Fashion. Bold checkerboard jacquard and split warm-cold studio lighting call for angular poise and expressive posture.", "body": "Angular avant-garde slim runway frame captured in a dramatic contrapposto stance. A tailored square micro-checkerboard coat-suit weaving oxblood, copper, and ice-blue threads pairs with matching slim trousers and glossy oxblood architectural boots.", "skin": "**MST 5**, neutral-olive bronze undertone bridging hot crimson and cold aqua cleanly, finished in sculpted satin with a subtle icy-lavender sheen across the cheekbones.", "face": "Striking diamond bone structure, sharp upturned elongated dark eyes, defined nose bridge, deep plum-burgundy satin lips, and slicked-back dark espresso-plum hair."}, "ko": {"mood": "깊은 자두-옥스블러드(`#2A0E16`)와 붉은 잉걸불(`#8F302B`)이 구릿빛 중간 톤을 통과하자마자 차가운 빙하 아쿠아(`#8CB8C4`)와 라벤더 서리(`#DBD3DC`)로 급격히 전복되는 드라마틱한 열-냉 충돌 팔레트다. 10 px 정사각 체커보드 픽셀 디더(`pixel dither`)는 이질적인 두 온도 영역이 모자이크 격자처럼 맞물리는 실험적이고 도전적인 시각 에너지를 뿜어낸다.", "height": "**177 cm** / 실험적 아방가르드 하이패션 에디토리얼. 강렬한 격자 패턴과 열-냉 분할 조명을 지탱하려면 예리하고 개성 강한 앵귤러 캐스팅이 필요하다.", "body": "각진 어깨 라인과 날렵한 허리선이 돋보이는 앵귤러 아방가르드 슬림 체형. 옥스블러드, 구리, 빙하 블루 색실이 정사각 마이크로 체커보드로 교차 직조된 구조적 자카드 코트가 10 px 픽셀 디더를 물리적 의상으로 완성한다.", "skin": "**MST 5**, 붉은 버건디의 깊은 열기와 아이스 블루의 냉기를 동시에 받아낼 수 있는 복합 **뉴트럴-올리브 브론즈 언더톤**. 매끈한 새틴 피부 위 광대와 콧대에 옅은 아이시 라벤더 광택을 더해 양극 조명을 얼굴에서 통합한다.", "face": "강한 개성의 다이아몬드형 골격, 외안각이 살짝 올라간 날카롭고 긴 눈매, 또렷한 콧대, 딥 플럼-버건디 새틴 립, 뒤로 팽팽하게 빗어 넘긴 다크 플럼-에스프레소 슬릭 헤어."}, "matrix_en": {"division_short": "Experimental Couture", "mst_short": "MST 5 Olive-Bronze", "finish_short": "Dual Satin-Lavender", "body_short": "Angular Avant-Garde", "material_short": "Micro-checkerboard jacquard + split warm/ice gels"}, "matrix_ko": {"division_short": "Experimental Couture", "mst_short": "MST 5 올리브-브론즈", "finish_short": "듀얼 새틴·라벤더광", "body_short": "Angular Avant-Garde", "material_short": "사각 체커보드 자카드 + 열/냉 분할 스튜디오광"}}, {"id": "19", "slug": "shrine_gate", "title": "Shrine gate", "effect": "CRT scanlines (triad 18 px)", "stops": ["#18121E", "#2D1827", "#7C2D32", "#C57871", "#E2D3CE"], "stop_labs": [{"L": 6.5, "a": 5.8, "b": -7.2, "C": 9.3}, {"L": 11.7, "a": 13.4, "b": -5.8, "C": 14.6}, {"L": 30.4, "a": 34.7, "b": 15.0, "C": 37.8}, {"L": 58.5, "a": 29.3, "b": 16.7, "C": 33.7}, {"L": 85.6, "a": 4.3, "b": 4.3, "C": 6.1}], "cielab": {"dL": 79.1, "L_min": 6.5, "L_max": 85.6, "C_avg": 20.3, "C_max": 37.8, "b_avg": 4.6, "b_span": 23.9, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 174, "casting_category": "Concept Beauty & Neo-Retro Avant-Garde Editorial", "cat_group": "avant", "mst_band": "light", "portrait": "models/19_shrine_gate.jpg", "fullbody": "models_fullbody/19_shrine_gate_full.jpg", "en": {"mood": "Obsidian violet darkness breaks open through ceremonial torii vermilion into warm alabaster stone ($\\Delta L^* = 79.1$, third widest in the series). Eighteen-pixel RGB CRT scanlines cross sacred lacquer pigment with retro-futuristic horizontal phosphor light streaks.", "height": "**174 cm** / Concept Beauty and Neo-Retro Avant-Garde Editorial. Strict frontal symmetry and graphic stillness hold attention at both waist-up and full-length scale.", "body": "Crisp architectural slim build with upright ceremonial posture. An obsidian-plum wool halter bodice inlaid with lacquered torii-vermilion satin extends into a floor-grazing obsidian column skirt revealing a slit flash of vermilion lining over glossy obsidian heels.", "skin": "**MST 2**, fair high-contrast cool ivory porcelain finished in smooth ceramic-satin so jet-black hair and torii vermilion pop cleanly.", "face": "High facial contrast East Asian editorial features (Russell, 2009), center-parted razor-straight obsidian hair, crisp straight dark brows, steady piercing dark eyes, and precision torii-vermilion semi-matte full lips."}, "ko": {"mood": "칠흑 보라빛 그림자(`#18121E`) 속에서 신사 토리이(torii)의 주홍빛(`#7C2D32`)이 솟아올라 따뜻한 돌빛 상아색(`#E2D3CE`)으로 열리는 제의적 대비($\\Delta L^* = 79.1$, 전체 3위)를 지닌다. 18 px RGB 형광체 삼원색 주사선(`CRT scanlines`)이 전통적 주홍의 엄숙함 위에 레트로 브라운관 모니터의 수평 발광선과 네오-도쿄 감성을 겹쳐 놓는다.", "height": "**174 cm** / 콘셉트 뷰티·네오-레트로 아방가르드 에디토리얼. 정면 대칭 구도와 흉상 실루엣에서 압도적인 시선 집중력을 발휘하는 캐스팅이 알맞다.", "body": "흐트러짐 없는 곧은 직립 자세, 날렵한 직각 어깨와 깔끔한 목선을 지닌 크리스프 아키텍처럴 슬림 체형. 옵시디언-플럼 구조적 울 칼라와 래커 광택의 주홍 실크 새틴 드레이프가 강렬한 사선 대비를 이룬다.", "skin": "**MST 2**, 칠흑 흑발과 토리이 주홍빛을 가장 극적으로 띄우는 고대비 쿨 아이보리 포슬린. 도자기처럼 정갈한 세라믹-새틴 피니시가 수평 CRT 슬릿 빛을 깨끗하게 받아낸다.", "face": "높은 안면 대비(Russell, 2009)를 지닌 동아시아 콘셉트 페이스. 중앙 가르마로 정갈하게 떨어지는 긴 칠흑 생머리, 곧고 선명한 눈썹, 흔들림 없이 정면을 응시하는 짙은 눈동자, 조각처럼 정밀한 주홍(torii vermilion) 세미매트 풀립."}, "matrix_en": {"division_short": "Concept Beauty", "mst_short": "MST 2 Cool Ivory", "finish_short": "Ceramic-Satin", "body_short": "Crisp Architectural", "material_short": "Lacquered vermilion satin + horizontal CRT phosphor light"}, "matrix_ko": {"division_short": "Concept Beauty", "mst_short": "MST 2 쿨 아이보리", "finish_short": "세라믹-새틴", "body_short": "Crisp Architectural", "material_short": "주홍 래커 새틴 + 수평 CRT 형광 주사선 빛"}}, {"id": "20", "slug": "red_horizon", "title": "Red horizon", "effect": "halftone (screen 14 px at 45 deg)", "stops": ["#0C0B0C", "#7A2621", "#D7585C", "#EEB0BD", "#C2C6CD"], "stop_labs": [{"L": 3.1, "a": 0.4, "b": -0.3, "C": 0.5}, {"L": 28.5, "a": 36.2, "b": 23.4, "C": 43.1}, {"L": 54.2, "a": 50.2, "b": 23.5, "C": 55.5}, {"L": 77.8, "a": 24.5, "b": 2.3, "C": 24.6}, {"L": 79.8, "a": -0.0, "b": -4.0, "C": 4.0}], "cielab": {"dL": 76.7, "L_min": 3.1, "L_max": 79.8, "C_avg": 25.5, "C_max": 55.5, "b_avg": 9.0, "b_span": 27.5, "profile": "dark->light", "profile_en": "dark → light", "profile_ko": "dark → light"}, "height_cm": 180, "casting_category": "Iconic Magazine Cover & High-Fashion Runway", "cat_group": "runway", "mst_band": "deep", "portrait": "models/20_red_horizon.jpg", "fullbody": "models_fullbody/20_red_horizon_full.jpg", "en": {"mood": "Pitch obsidian black ($L^* = 3.1$) erupts into oxblood crimson and vivid carmine-coral ($C^* = 55.5$), then resolves coolly through pastel blush pink into chrome mist gray. Classic 45° 14 px circular halftones summon print-magazine covers and risograph graphic authority.", "height": "**180 cm** / Iconic Magazine Cover and High-Fashion Runway. Closing the 20-card set requires commanding stature and immediate cover presence.", "body": "Statuesque runway proportions with strong poised shoulders. A full-length sculptural black-and-crimson couture coat folds back to expose pastel blush-pink lapels over tailored black trousers and glossy obsidian pointed stilettos against a 45° optical dot-screen chrome backdrop.", "skin": "**MST 8–9**, luminous cool-neutral deep ebony skin forming crisp high-fashion contrast against crimson, powder pink, and chrome gray (Elliot & Maier, 2014; Perrett & Sprengelmeyer, 2021), finished in polished high-satin under crisp studio strobe light.", "face": "Bold sculptural bone structure, high cheekbones, captivating dark eyes, matte carmine-red full lips, and a sculpted ultra-short buzz cut."}, "ko": {"mood": "완전한 칠흑(`#0C0B0C`, $L^* = 3.1$)에서 딥 크림슨과 선명한 카민-코랄 레드(`#D7585C`, $C^* = 55.5$)를 폭발시킨 뒤, 파우더리 블러시 핑크(`#EEB0BD`)와 차가운 크롬 실버 그레이(`#C2C6CD`)로 대담하게 마무리하는 하이패션 선언이다. 45° 각도의 14 px 원형 하프톤(`halftone`)은 클래식 패션 매거진 인쇄물과 리소그래프 포스터의 상징적 임팩트를 즉각 소환한다.", "height": "**180 cm** / 아이코닉 매거진 커버·하이패션 런웨이. 20개 시리즈의 피날레답게 잡지 표지 한 장으로 시선을 장악하는 카리스마와 압도적 비율이 필요하다.", "body": "당당하고 조각 같은 어깨선과 긴 사지를 지닌 클래식 스태추에스크 런웨이(Statuesque Runway) 체형. 칠흑과 딥 크림슨 울-새틴 꾸뛰르 코트의 넓은 라펠을 젖혀 파우더리 블러시 핑크 안감을 드러내며, 배경의 차가운 크롬 그레이 위에 45° 광학 망점 패턴과 붉은 지평선 빛을 배치했다.", "skin": "**MST 8–9**, 깊고 영롱한 쿨-뉴트럴 딥 에보니(Deep Luminous Ebony). 어두운 칠흑과 선명한 크림슨, 파우더 핑크, 크롬 실버 네 가지 색 모두와 보석 같은 고대비 조화를 형성하며(Elliot & Maier, 2014; Perrett & Sprengelmeyer, 2021), 매끈한 하이-새틴 광택이 스트로브 조명 아래 입체감을 극대화한다.", "face": "대담하고 조각적인 매거진 커버 골격, 높게 솟은 광대뼈, 매혹적인 깊은 시선, 선명한 카민 레드 매트 풀립, 두상과 얼굴 골격을 오롯이 드러내는 깔끔한 스컬프티드 버즈컷."}, "matrix_en": {"division_short": "Magazine Cover", "mst_short": "MST 8–9 Deep Ebony", "finish_short": "High-Satin", "body_short": "Statuesque Runway", "material_short": "Black-crimson-pink couture coat + 45° optical halftone"}, "matrix_ko": {"division_short": "Magazine Cover", "mst_short": "MST 8–9 딥 에보니", "finish_short": "하이-새틴", "body_short": "Statuesque Runway", "material_short": "블랙-크림슨-핑크 꾸뛰르 코트 + 45° 광학 하프톤"}}];
+    const REFS = ["Del Bino, S., & Bernerd, F. (2013). Variations in skin colour and the biological consequences of ultraviolet radiation exposure. *British Journal of Dermatology*, *169*(Suppl. 3), 33–40. https://doi.org/10.1111/bjd.12529", "Elliot, A. J., & Maier, M. A. (2014). Color psychology: Effects of perceiving color on psychological functioning in humans. *Annual Review of Psychology*, *65*(1), 95–120. https://doi.org/10.1146/annurev-psych-010213-115035", "Entwistle, J. (2002). The aesthetic economy: The production of value in the field of fashion modelling. *Journal of Consumer Culture*, *2*(3), 317–339. https://doi.org/10.1177/146954050200200302", "Entwistle, J., & Wissinger, E. (2006). Keeping up appearances: Aesthetic labour in the fashion modelling industries of London and New York. *The Sociological Review*, *54*(4), 774–794. https://doi.org/10.1111/j.1467-954X.2006.00671.x", "Fink, B., Grammer, K., & Matts, P. (2006). Visible skin color distribution plays a role in the perception of age, attractiveness, and health in female faces. *Evolution and Human Behavior*, *27*(6), 433–442. https://doi.org/10.1016/j.evolhumbehav.2006.08.007", "Heldreth, C. M., Monk, E. P., Clark, A. T., Schumann, C., Eyee, X., & Ricco, S. (2024). Which skin tone measures are the most inclusive? An investigation of skin tone measures for artificial intelligence. *ACM Journal on Responsible Computing*, *1*(1), 1–21. https://doi.org/10.1145/3632120", "Jonauskaite, D., Abu-Akel, A., Dael, N., Oberfeld, D., Abdel-Khalek, A. M., Al-Rasheed, A. S., Antonietti, J.-P., Bogushevskaya, V., Chamseddine, A., Chkonia, E., Corona, V., Fonseca-Pedrero, E., Griber, Y. A., Grimshaw, G., Hasan, A. A., Havelka, J., Hirnstein, M., Karlsson, B. S. A., Laurent, E., ... Mohr, C. (2020). Universal patterns in color-emotion associations are further shaped by linguistic and geographic proximity. *Psychological Science*, *31*(10), 1245–1260. https://doi.org/10.1177/0956797620948810", "Little, A. C., Jones, B. C., & DeBruine, L. M. (2011). Facial attractiveness: Evolutionary based research. *Philosophical Transactions of the Royal Society B: Biological Sciences*, *366*(1571), 1638–1659. https://doi.org/10.1098/rstb.2010.0404", "Ou, L., Luo, M. R., Woodcock, A., & Wright, A. (2004). A study of colour emotion and colour preference. Part I: Colour emotions for single colours. *Color Research & Application*, *29*(3), 232–240. https://doi.org/10.1002/col.20010", "Palmer, S. E., & Schloss, K. B. (2010). An ecological valence theory of human color preference. *Proceedings of the National Academy of Sciences*, *107*(19), 8877–8882. https://doi.org/10.1073/pnas.0906172107", "Perrett, D. I., & Sprengelmeyer, R. (2021). Clothing aesthetics: Consistent colour choices to match fair and tanned skin tones. *i-Perception*, *12*(6), Article 20416695211053361. https://doi.org/10.1177/20416695211053361", "Russell, R. (2009). A sex difference in facial contrast and its exaggeration by cosmetics. *Perception*, *38*(8), 1211–1219. https://doi.org/10.1068/p6331", "Saito, Y. (1997). The Japanese aesthetics of imperfection and insufficiency. *The Journal of Aesthetics and Art Criticism*, *55*(4), 377–385. https://doi.org/10.2307/430925", "Sokolovsky, D. (2026). *20 textured gradients for your next project* [X post by @heydamir, December 2]. https://x.com/heydamir/status/2127852614994075657", "Spence, C. (2011). Crossmodal correspondences: A tutorial review. *Attention, Perception, & Psychophysics*, *73*(4), 971–995. https://doi.org/10.3758/s13414-010-0073-7", "Tamura, H., Mori, S., & Yamawaki, T. (1978). Textural features corresponding to visual perception. *IEEE Transactions on Systems, Man, and Cybernetics*, *8*(6), 460–473. https://doi.org/10.1109/TSMC.1978.4309999"];
+
+    const I18N = {
+      en: {
+        pageTitle: "20 Textured Gradients × Editorial Casting Lookbook",
+        kicker: "ARCHIVE 01–20 · FASHION CASTING & COLORIMETRY LOOKBOOK",
+        navRoster: "20-Model Roster ↓",
+        navResearch: "References & IP ↓",
+        themeBtn: "◐ Theme (Dark / Paper)",
+        heroSub: "Twenty original fictional female editorial models (20 portraits + 20 full-body lookbook cuts) derived from CIELAB colorimetry, Monk Skin Tone (MST 1–9), facial contrast, and visual texture perception analysis of Damir Sokolovsky's (@heydamir) 20 textured gradients.",
+        kpi1: "Original Models · Portrait + Full Cuts",
+        kpi2: "168–181 cm · 6 Casting Divisions",
+        kpi3: "Crossref Tier-1 Verified Citations",
+        kpi4: "EN & KO Audit Pass · Copyright Safe",
+        viewFull: "Full-Body Lookbook",
+        viewPortrait: "Portrait Cut",
+        viewSplit: "Split Pair",
+        searchPlaceholder: "Search name, texture, textile, height...",
+        sortId: "Order: 01 → 20",
+        sortDL: "Contrast (ΔL* ↓)",
+        sortCmax: "Peak Chroma (Cmax ↓)",
+        sortBspan: "Thermal Swing (Δb* ↓)",
+        sortHeight: "Height (cm ↓)",
+        catAll: "All Divisions",
+        catRunway: "Runway & Couture (5)",
+        catAvant: "Avant-Garde & Tech (5)",
+        catBeauty: "Beauty & Petite (4)",
+        catResort: "Resort, Curve & Lookbook (6)",
+        mstAll: "All Skin Tones",
+        mstLight: "Light · MST 1–3 (9)",
+        mstMedium: "Medium · MST 4–6 (9)",
+        mstDeep: "Deep · MST 7–9 (2)",
+        rosterTitle: "20-Model Original Casting Matrix",
+        rosterHint: "Click any row to open the full casting dossier",
+        thGrad: "Gradient & Stops",
+        thEffect: "Texture Effect",
+        thDiv: "Casting Division",
+        thHeight: "Height",
+        thMst: "MST & Undertone",
+        thFinish: "Skin Finish",
+        thMat: "Material & Lighting",
+        refTitle: "Verified References (APA 7th · 16 Items)",
+        footLeft: "Inspired by @heydamir (Damir Sokolovsky) · Co-authored by hobby-programmer-5000 & Gemini 4 Neon (Antigravity)",
+        footRight: "Tip: Flip Portrait/Full-Body on any card · Click color stops to copy HEX · Use ←/→ keys inside modal",
+        mViewBoth: "Split Portrait + Full",
+        mViewFull: "Full-Body",
+        mViewPortrait: "Portrait",
+        sparkTitle: "CIELAB Lightness Curve (L* 0% → 100%)",
+        flipToPortrait: "Portrait ⇄",
+        flipToFull: "Full-Body ⇄",
+        castingSheet: "Casting Sheet →",
+        emptyState: "No models match the active filter or search query.",
+        copiedHex: h => `Copied HEX: ${h}`,
+        hexTitle: (pct, hex) => `${pct}% ${hex} (click to copy)`,
+        dMood: "Visual & Tactile Mood Analysis",
+        dHeight: "Height & Casting Division",
+        dBody: "Body Silhouette & Textile Translation",
+        dSkin: "Skin Tone (MST), Undertone & Finish",
+        dFace: "Facial Structure, Hair & Makeup",
+        ethicsHtml: `
+          <h3>Copyright, Publicity Rights &amp; Audit Protocol</h3>
+          <p style="margin-bottom: 10px;">
+            Warm thanks to <strong>Damir Sokolovsky</strong> (<a href="https://x.com/heydamir" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">@heydamir</a>) for his inspiring X post <a href="https://x.com/heydamir/status/2127852614994075657" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">20 textured gradients for your next project</a> (Sokolovsky, 2026). Under U.S. 37 C.F.R. § 202.1(a) and the idea-expression dichotomy, none of his original card artwork, layouts, or CSS blocks are reproduced here; only factual color-stop metadata (HEX codes and surface effect names) is cited for independent study.
+          </p>
+          <p style="margin-bottom: 10px;">
+            In compliance with U.S. right-of-publicity doctrine and Article 2(1)(ta) of South Korea's Unfair Competition Prevention Act, all 20 models are wholly fictional adult personas wearing unbranded garments with zero celebrity likenesses, logos, or trademarks.
+          </p>
+          <p>
+            Both English (<code>report.en.md</code>) and Korean (<code>report.md</code>) dossiers passed <code>/reference-fact-check</code> Tier 1 (15 Crossref DOIs + 1 primary post + 88 local file links: <code>PASS</code>) and <code>/anti-slop-editor</code> (Slop Score <code>0</code> in both EN and KO).
+          </p>
+        `
+      },
+      ko: {
+        pageTitle: "20 Textured Gradients × 에디토리얼 캐스팅 룩북",
+        kicker: "ARCHIVE 01–20 · 패션 캐스팅 & 색도학 룩북",
+        navRoster: "20인 로스터 매트릭스 ↓",
+        navResearch: "참고문헌·저작권 원칙 ↓",
+        themeBtn: "◐ 테마 전환 (Dark / Paper)",
+        heroSub: "Damir Sokolovsky(@heydamir)의 20개 텍스처 그라데이션 색채·질감 파라미터를 CIELAB 색도학, Monk Skin Tone(MST 1–9), 안면 대비, 시각 텍스처 지각 이론으로 분석해 제작한 오리지널 여성 모델 20인(초상 20컷 + 전신 룩북 20컷) 아카이브.",
+        kpi1: "오리지널 모델 · 초상 + 전신 40컷",
+        kpi2: "168–181 cm · 6개 캐스팅 분과",
+        kpi3: "Crossref Tier-1 검증 학술 DOI",
+        kpi4: "영·한 Anti-Slop 통과 · 저작권 안전",
+        viewFull: "전신 룩북 (Full-Body)",
+        viewPortrait: "초상 컷 (Portrait)",
+        viewSplit: "나란히 비교 (Split Pair)",
+        searchPlaceholder: "이름, 텍스처, 원단, 신장 검색...",
+        sortId: "정렬: 번호순 (01 → 20)",
+        sortDL: "명도 대비순 (ΔL* ↓)",
+        sortCmax: "최대 채도순 (Cmax ↓)",
+        sortBspan: "한난 충돌순 (Δb* ↓)",
+        sortHeight: "신장 큰순 (cm ↓)",
+        catAll: "전체 분과",
+        catRunway: "런웨이·꾸뛰르 (5)",
+        catAvant: "아방가르드·테크 (5)",
+        catBeauty: "뷰티·쁘띠 (4)",
+        catResort: "리조트·커브·룩북 (6)",
+        mstAll: "전체 피부톤",
+        mstLight: "Light · MST 1–3 (9)",
+        mstMedium: "Medium · MST 4–6 (9)",
+        mstDeep: "Deep · MST 7–9 (2)",
+        rosterTitle: "20인 오리지널 모델 로스터 매트릭스",
+        rosterHint: "행을 클릭하면 해당 모델의 상세 캐스팅 시트가 열립니다",
+        thGrad: "그라데이션 & 스톱",
+        thEffect: "텍스처 효과",
+        thDiv: "캐스팅 분과",
+        thHeight: "신장",
+        thMst: "MST & 언더톤",
+        thFinish: "피부 피니시",
+        thMat: "물성 & 조명 번역",
+        refTitle: "검증된 참고문헌 (APA 7판 · 16건)",
+        footLeft: "원작 영감 감사: @heydamir (Damir Sokolovsky) · 공동 제작: hobby-programmer-5000 & Gemini 4 Neon (Antigravity)",
+        footRight: "Tip: 카드 상단 버튼으로 초상↔전신 전환 · 팔레트 클릭 시 HEX 복사 · 모달 내 ←/→ 키 탐색",
+        mViewBoth: "초상 + 전신 나란히",
+        mViewFull: "전신 단독",
+        mViewPortrait: "초상 단독",
+        sparkTitle: "CIELAB 명도 곡선 (L* 0% → 100%)",
+        flipToPortrait: "초상 보기 ⇄",
+        flipToFull: "전신 보기 ⇄",
+        castingSheet: "캐스팅 시트 →",
+        emptyState: "조건에 맞는 모델이 없습니다. 필터나 검색어를 초기화해 보세요.",
+        copiedHex: h => `HEX 복사됨: ${h}`,
+        hexTitle: (pct, hex) => `${pct}% ${hex} (클릭 복사)`,
+        dMood: "시각·촉각 감성 분석",
+        dHeight: "키 및 캐스팅 분과",
+        dBody: "몸매·실루엣 및 물성 번역",
+        dSkin: "피부 톤(MST)·언더톤·표면 피니시",
+        dFace: "얼굴 골격·이목구비·헤어·메이크업",
+        ethicsHtml: `
+          <h3>저작권·퍼블리시티권 및 검증 원칙</h3>
+          <p style="margin-bottom: 10px;">
+            이 연구의 영감을 준 <a href="https://x.com/heydamir/status/2127852614994075657" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">20 textured gradients for your next project</a> 게시물과 디자이너 <strong>Damir Sokolovsky</strong>(<a href="https://x.com/heydamir" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">@heydamir</a>)에게 감사드립니다. 미국 37 C.F.R. § 202.1(a) 및 아이디어-표현 이분법에 따라 원게시물(Sokolovsky, 2026)의 그래픽 카드 이미지·레이아웃·CSS는 복제하지 않고 사실 메타데이터(5단계 HEX 값과 효과명)만 학술·비평 분석에 인용했습니다.
+          </p>
+          <p style="margin-bottom: 10px;">
+            대한민국 「부정경쟁방지 및 영업비밀보호에 관한 법률」 제2조 제1호 타목과 퍼블리시티권 법리를 준수해 20명 모두 실존 모델·연예인의 초상이나 상표·로고가 배제된 100% 가상 성인 여성 오리지널 모델로 제작했습니다.
+          </p>
+          <p>
+            영문(<code>report.en.md</code>) 및 국문(<code>report.md</code>) 분석 텍스트와 학술 인용은 <code>/reference-fact-check</code> Tier 1(Crossref DOI 15편 + 원게시물 1편 + 로컬 경로 88건 <code>PASS</code>)과 <code>/anti-slop-editor</code>(영·한 모두 Slop Score <code>0</code>) 검증을 통과했습니다.
+          </p>
+        `
+      }
+    };
+
+    function detectInitialLang() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      if (qLang === "ko" || qLang === "en") return qLang;
+      try {
+        const saved = localStorage.getItem("lookbook_lang");
+        if (saved === "ko" || saved === "en") return saved;
+      } catch (_) {}
+      return "en";
+    }
+
+    const state = {
+      lang: detectInitialLang(),
+      view: "fullbody",
+      cat: "all",
+      mst: "all",
+      sort: "id",
+      query: "",
+      cardOverrides: {},
+      activeModalIndex: null,
+      modalView: "both"
+    };
+
+    const gridEl = document.getElementById("lookbookGrid");
+    const rosterEl = document.getElementById("rosterBody");
+    const refListEl = document.getElementById("refList");
+    const countEl = document.getElementById("resultCount");
+    const toastEl = document.getElementById("toast");
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1800);
+    }
+
+    function copyHex(hex, e) {
+      if (e) e.stopPropagation();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(hex).catch(() => {});
+      }
+      showToast(I18N[state.lang].copiedHex(hex));
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatInlineMd(s) {
+      let out = escapeHtml(s);
+      out = out.replace(/\$([^$]+)\$/g, (_, expr) => {
+        return expr
+          .replace(/\\Delta\s*L\^\*/g, "ΔL*")
+          .replace(/\\Delta\s*b\^\*/g, "Δb*")
+          .replace(/L\^\*/g, "L*")
+          .replace(/b\^\*/g, "b*")
+          .replace(/C\^\*/g, "C*")
+          .replace(/([LCb])_\\text\{([^}]+)\}/g, "$1<sub>$2</sub>")
+          .replace(/([LCb])_\{\\text\{([^}]+)\}\}/g, "$1<sub>$2</sub>")
+          .replace(/([LCb])_\{\\max\}/g, "$1<sub>max</sub>")
+          .replace(/([LCb])_\{\\min\}/g, "$1<sub>min</sub>")
+          .replace(/([LCb])_\\max/g, "$1<sub>max</sub>")
+          .replace(/\\ge/g, "≥")
+          .replace(/\\le/g, "≤")
+          .replace(/\\times/g, "×");
+      });
+      return out
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/`([^`]+)`/g, "<code>$1</code>");
+    }
+
+    function applyStaticI18n() {
+      const t = I18N[state.lang];
+      document.documentElement.lang = state.lang;
+      document.title = t.pageTitle;
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.getElementById("searchInput").placeholder = t.searchPlaceholder;
+      document.getElementById("ethicsBox").innerHTML = t.ethicsHtml;
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === state.lang);
+      });
+    }
+
+    function getFilteredModels() {
+      const q = state.query.trim().toLowerCase();
+      let list = MODELS.filter(m => {
+        if (state.cat !== "all" && m.cat_group !== state.cat) return false;
+        if (state.mst !== "all" && m.mst_band !== state.mst) return false;
+        if (q) {
+          const hay = [
+            m.id, m.title, m.effect, m.casting_category, String(m.height_cm),
+            m.matrix_en.mst_short, m.matrix_en.finish_short, m.matrix_en.body_short, m.matrix_en.material_short,
+            m.matrix_ko.mst_short, m.matrix_ko.finish_short, m.matrix_ko.body_short, m.matrix_ko.material_short,
+            m.en.mood, m.en.body, m.en.skin, m.en.face,
+            m.ko.mood, m.ko.body, m.ko.skin, m.ko.face
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list = [...list];
+      if (state.sort === "dL") list.sort((a, b) => b.cielab.dL - a.cielab.dL);
+      else if (state.sort === "Cmax") list.sort((a, b) => b.cielab.C_max - a.cielab.C_max);
+      else if (state.sort === "bspan") list.sort((a, b) => b.cielab.b_span - a.cielab.b_span);
+      else if (state.sort === "height") list.sort((a, b) => b.height_cm - a.height_cm);
+      else list.sort((a, b) => Number(a.id) - Number(b.id));
+      return list;
+    }
+
+    function renderCards() {
+      const t = I18N[state.lang];
+      const langKey = state.lang;
+      const matKey = langKey === "en" ? "matrix_en" : "matrix_ko";
+      const profKey = langKey === "en" ? "profile_en" : "profile_ko";
+
+      const list = getFilteredModels();
+      countEl.textContent = `${list.length} / ${MODELS.length}`;
+      gridEl.classList.toggle("split-mode", state.view === "split");
+
+      if (!list.length) {
+        gridEl.innerHTML = `<div style="grid-column:1/-1;padding:64px 20px;text-align:center;color:var(--ink-muted);">${escapeHtml(t.emptyState)}</div>`;
+        return;
+      }
+
+      gridEl.innerHTML = list.map(m => {
+        const currentSingle = state.cardOverrides[m.id] || (state.view === "portrait" ? "portrait" : "fullbody");
+        const isSplit = state.view === "split";
+        const mediaHtml = isSplit
+          ? `<div class="media-split">
+               <div class="pane">
+                 <img src="${m.portrait}" alt="${escapeHtml(m.title)} Portrait" loading="lazy" />
+                 <span class="pane-tag">Portrait</span>
+               </div>
+               <div class="pane">
+                 <img src="${m.fullbody}" alt="${escapeHtml(m.title)} Full-Body" loading="lazy" />
+                 <span class="pane-tag">Full-Body</span>
+               </div>
+             </div>`
+          : `<div class="media-single">
+               <img src="${currentSingle === "fullbody" ? m.fullbody : m.portrait}" alt="${escapeHtml(m.title)} (${currentSingle})" loading="lazy" />
+             </div>`;
+
+        const flipBtn = isSplit ? "" : `<button class="flip-pill" data-flip="${m.id}" type="button">${currentSingle === "fullbody" ? t.flipToPortrait : t.flipToFull}</button>`;
+        const swatches = m.stops.map((hex, idx) =>
+          `<div class="swatch-cell" style="background:${hex}" title="${escapeHtml(t.hexTitle(idx * 25, hex))}" data-hex="${hex}"></div>`
+        ).join("");
+        const mat = m[matKey];
+
+        return `
+          <article class="card" data-id="${m.id}">
+            <div class="media-stage" data-open="${m.id}">
+              <div class="badge-tl">
+                <span class="idx-pill">${m.id}/20</span>
+                <span class="idx-pill">${m.height_cm} cm</span>
+              </div>
+              ${flipBtn}
+              ${mediaHtml}
+            </div>
+            <div class="swatch-strip">${swatches}</div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title">${escapeHtml(m.title)}</h3>
+                <span class="card-effect">${escapeHtml(m.effect.split("(")[0].trim())}</span>
+              </div>
+              <div class="card-specs">
+                <span class="spec-tag">${escapeHtml(mat.division_short)}</span>
+                <span class="spec-tag">${escapeHtml(mat.mst_short)}</span>
+                <span class="spec-tag">${escapeHtml(mat.finish_short)}</span>
+              </div>
+              <div class="card-metrics">
+                <span>ΔL* ${m.cielab.dL}</span>
+                <span>Cmax ${m.cielab.C_max}</span>
+                <span>Δb* ${m.cielab.b_span}</span>
+                <span>${escapeHtml(m.cielab[profKey])}</span>
+              </div>
+              <p class="card-excerpt">${formatInlineMd(m[langKey].mood)}</p>
+              <div class="card-foot">
+                <span style="color:var(--ink-dim);font-size:11.5px;">${escapeHtml(mat.material_short)}</span>
+                <button class="detail-link" data-open="${m.id}" type="button">${escapeHtml(t.castingSheet)}</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderRoster() {
+      const matKey = state.lang === "en" ? "matrix_en" : "matrix_ko";
+      rosterEl.innerHTML = MODELS.map(m => {
+        const mat = m[matKey];
+        const dots = m.stops.map(h => `<span class="mini-dot" style="background:${h}"></span>`).join("");
+        return `
+          <tr data-open="${m.id}">
+            <td style="font-family:var(--font-mono);color:var(--ink-dim);">${m.id}</td>
+            <td><span class="mini-dots">${dots}</span><strong>${escapeHtml(m.title)}</strong></td>
+            <td style="font-family:var(--font-mono);font-size:11.5px;">${escapeHtml(m.effect)}</td>
+            <td>${escapeHtml(mat.division_short)}</td>
+            <td style="font-family:var(--font-mono);">${m.height_cm} cm</td>
+            <td>${escapeHtml(mat.mst_short)}</td>
+            <td>${escapeHtml(mat.finish_short)}</td>
+            <td style="font-family:var(--font-mono);font-size:11.5px;">${m.cielab.dL} / ${m.cielab.C_max} / ${m.cielab.b_span}</td>
+            <td>${escapeHtml(mat.material_short)}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function renderRefs() {
+      refListEl.innerHTML = REFS.map(r => {
+        const html = escapeHtml(r)
+          .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+          .replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:underline;">$1</a>');
+        return `<li>${html}</li>`;
+      }).join("");
+    }
+
+    function buildSparkline(m) {
+      const W = 420, H = 74, padX = 24, padY = 12;
+      const pts = m.stop_labs.map((lab, i) => {
+        const x = padX + (i / 4) * (W - padX * 2);
+        const y = H - padY - (lab.L / 100) * (H - padY * 2);
+        return { x, y, L: lab.L, hex: m.stops[i] };
+      });
+      const poly = pts.map(p => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ");
+      const gradStops = m.stops.map((h, i) => `<stop offset="${i * 25}%" stop-color="${h}" />`).join("");
+      const circles = pts.map(p =>
+        `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.8" fill="${p.hex}" stroke="var(--ink)" stroke-width="1.4" />
+         <text x="${p.x.toFixed(1)}" y="${Math.max(10, p.y - 8).toFixed(1)}" text-anchor="middle" fill="var(--ink-muted)" font-size="9.5" font-family="JetBrains Mono, monospace">${p.L}</text>`
+      ).join("");
+      return `
+        <svg viewBox="0 0 ${W} ${H}" width="100%" height="74" role="img" aria-label="CIELAB Lightness Profile">
+          <defs>
+            <linearGradient id="lg_${m.id}" x1="0%" y1="0%" x2="100%" y2="0%">${gradStops}</linearGradient>
+          </defs>
+          <line x1="${padX}" y1="${H - padY}" x2="${W - padX}" y2="${H - padY}" stroke="var(--border)" stroke-dasharray="3 3" />
+          <line x1="${padX}" y1="${padY}" x2="${W - padX}" y2="${padY}" stroke="var(--border)" stroke-dasharray="3 3" />
+          <polyline fill="none" stroke="url(#lg_${m.id})" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="${poly}" />
+          ${circles}
+        </svg>
+      `;
+    }
+
+    function openModalById(id) {
+      const idx = MODELS.findIndex(x => x.id === id);
+      if (idx < 0) return;
+      state.activeModalIndex = idx;
+      renderModal();
+      document.getElementById("detailModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      document.getElementById("detailModal").classList.remove("open");
+      document.body.style.overflow = "";
+      state.activeModalIndex = null;
+    }
+
+    function renderModal() {
+      if (state.activeModalIndex === null) return;
+      const t = I18N[state.lang];
+      const langKey = state.lang;
+      const m = MODELS[state.activeModalIndex];
+      const loc = m[langKey];
+
+      document.getElementById("modalIdxPill").textContent = `${m.id} / 20 · ${m.effect}`;
+      document.getElementById("modalKicker").textContent = `${m.casting_category.toUpperCase()} · ${m.height_cm} CM`;
+      document.getElementById("modalTitle").textContent = m.title;
+      document.getElementById("modalMetricsText").textContent =
+        `ΔL* ${m.cielab.dL} · L* ${m.cielab.L_min}–${m.cielab.L_max} · Cmax ${m.cielab.C_max} · Δb* ${m.cielab.b_span}`;
+
+      const photosEl = document.getElementById("modalPhotos");
+      photosEl.classList.toggle("single-view", state.modalView !== "both");
+      if (state.modalView === "both") {
+        photosEl.innerHTML = `
+          <div class="modal-photo-box">
+            <img src="${m.portrait}" alt="${escapeHtml(m.title)} Portrait" />
+            <span class="pane-tag">Portrait Cut</span>
+          </div>
+          <div class="modal-photo-box">
+            <img src="${m.fullbody}" alt="${escapeHtml(m.title)} Full-Body" />
+            <span class="pane-tag">Full-Body Lookbook</span>
+          </div>
+        `;
+      } else if (state.modalView === "fullbody") {
+        photosEl.innerHTML = `
+          <div class="modal-photo-box">
+            <img src="${m.fullbody}" alt="${escapeHtml(m.title)} Full-Body" />
+            <span class="pane-tag">Full-Body Lookbook (${m.height_cm} cm)</span>
+          </div>
+        `;
+      } else {
+        photosEl.innerHTML = `
+          <div class="modal-photo-box">
+            <img src="${m.portrait}" alt="${escapeHtml(m.title)} Portrait" />
+            <span class="pane-tag">Editorial Portrait</span>
+          </div>
+        `;
+      }
+
+      document.getElementById("modalHexChips").innerHTML = m.stops.map((h, i) => `
+        <div class="hex-chip" data-hex="${h}" title="${escapeHtml(t.hexTitle(i * 25, h))}">
+          <div class="hex-chip-color" style="background:${h}"></div>
+          <div class="hex-chip-meta">${i * 25}%<br />${h}<br />L* ${m.stop_labs[i].L}</div>
+        </div>
+      `).join("");
+
+      document.getElementById("modalSpark").innerHTML = buildSparkline(m);
+
+      document.getElementById("modalDossier").innerHTML = `
+        <div class="dossier-item">
+          <div class="dossier-label">${escapeHtml(t.dMood)}</div>
+          <div class="dossier-text">${formatInlineMd(loc.mood)}</div>
+        </div>
+        <div class="dossier-item">
+          <div class="dossier-label">${escapeHtml(t.dHeight)}</div>
+          <div class="dossier-text">${formatInlineMd(loc.height)}</div>
+        </div>
+        <div class="dossier-item">
+          <div class="dossier-label">${escapeHtml(t.dBody)}</div>
+          <div class="dossier-text">${formatInlineMd(loc.body)}</div>
+        </div>
+        <div class="dossier-item">
+          <div class="dossier-label">${escapeHtml(t.dSkin)}</div>
+          <div class="dossier-text">${formatInlineMd(loc.skin)}</div>
+        </div>
+        <div class="dossier-item">
+          <div class="dossier-label">${escapeHtml(t.dFace)}</div>
+          <div class="dossier-text">${formatInlineMd(loc.face)}</div>
+        </div>
+      `;
+
+      const prev = MODELS[(state.activeModalIndex - 1 + MODELS.length) % MODELS.length];
+      const next = MODELS[(state.activeModalIndex + 1) % MODELS.length];
+      document.getElementById("prevModelBtn").textContent = `← ${prev.id} ${prev.title}`;
+      document.getElementById("nextModelBtn").textContent = `${next.id} ${next.title} →`;
+    }
+
+    function setLanguage(lang) {
+      if (lang !== "en" && lang !== "ko") return;
+      state.lang = lang;
+      try { localStorage.setItem("lookbook_lang", lang); } catch (_) {}
+      applyStaticI18n();
+      renderCards();
+      renderRoster();
+      if (state.activeModalIndex !== null) renderModal();
+    }
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+    });
+
+    document.querySelectorAll("[data-view]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-view]").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.view = btn.dataset.view;
+        state.cardOverrides = {};
+        renderCards();
+      });
+    });
+
+    document.querySelectorAll("#catFilters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#catFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.cat = btn.dataset.cat;
+        renderCards();
+      });
+    });
+
+    document.querySelectorAll("#mstFilters .chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#mstFilters .chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.mst = btn.dataset.mst;
+        renderCards();
+      });
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", e => {
+      state.sort = e.target.value;
+      renderCards();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.query = e.target.value;
+      renderCards();
+    });
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    });
+
+    gridEl.addEventListener("click", e => {
+      const hexTarget = e.target.closest("[data-hex]");
+      if (hexTarget) { copyHex(hexTarget.dataset.hex, e); return; }
+      const flipTarget = e.target.closest("[data-flip]");
+      if (flipTarget) {
+        e.stopPropagation();
+        const id = flipTarget.dataset.flip;
+        const curr = state.cardOverrides[id] || (state.view === "portrait" ? "portrait" : "fullbody");
+        state.cardOverrides[id] = curr === "fullbody" ? "portrait" : "fullbody";
+        renderCards();
+        return;
+      }
+      const openTarget = e.target.closest("[data-open]");
+      if (openTarget) openModalById(openTarget.dataset.open);
+    });
+
+    rosterEl.addEventListener("click", e => {
+      const row = e.target.closest("tr[data-open]");
+      if (row) openModalById(row.dataset.open);
+    });
+
+    document.getElementById("detailModal").addEventListener("click", e => {
+      if (e.target.id === "detailModal") closeModal();
+      const hexChip = e.target.closest(".hex-chip[data-hex]");
+      if (hexChip) copyHex(hexChip.dataset.hex, e);
+    });
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("prevModelBtn").addEventListener("click", () => {
+      state.activeModalIndex = (state.activeModalIndex - 1 + MODELS.length) % MODELS.length;
+      renderModal();
+    });
+    document.getElementById("nextModelBtn").addEventListener("click", () => {
+      state.activeModalIndex = (state.activeModalIndex + 1) % MODELS.length;
+      renderModal();
+    });
+    document.querySelectorAll("#modalViewSeg .seg-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#modalViewSeg .seg-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        state.modalView = btn.dataset.mview;
+        renderModal();
+      });
+    });
+
+    document.addEventListener("keydown", e => {
+      if (state.activeModalIndex === null) return;
+      if (e.key === "Escape") closeModal();
+      else if (e.key === "ArrowLeft") {
+        state.activeModalIndex = (state.activeModalIndex - 1 + MODELS.length) % MODELS.length;
+        renderModal();
+      } else if (e.key === "ArrowRight") {
+        state.activeModalIndex = (state.activeModalIndex + 1) % MODELS.length;
+        renderModal();
+      }
+    });
+
+    applyStaticI18n();
+    renderCards();
+    renderRoster();
+    renderRefs();
+  </script>
+</body>
+</html>

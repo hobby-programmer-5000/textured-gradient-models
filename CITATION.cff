@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this bilingual lookbook, CIELAB casting analysis, or build script, please cite it using the metadata below."
+title: "20 Textured Gradients: Colorimetry, Fashion Casting Analysis, and Original Editorial Model Archive"
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/hobby-programmer-5000/textured-gradient-models"
+url: "https://hobby-programmer-5000.github.io/textured-gradient-models/"
+license: "MIT"
+authors:
+  - alias: "hobby-programmer-5000"
+    email: "hobbyprogrammer5000@gmail.com"
+    affiliation: "Independent Creator & Researcher"
+  - name: "Gemini 4 Neon (Antigravity)"
+    affiliation: "AI Co-Author (Google DeepMind Model via Antigravity)"
+keywords:
+  - textured gradients
+  - fashion casting
+  - colorimetry
+  - CIELAB
+  - Monk Skin Tone
+  - editorial photography
+  - visual texture perception
+  - interactive lookbook
+abstract: >-
+  Bilingual (English default with instant Korean toggle) interactive fashion casting lookbook,
+  CIELAB colorimetry audit, 15-DOI peer-reviewed literature framework, and 40 original copyright-safe
+  synthetic editorial images (20 portraits and 20 identity-consistent full-body lookbook cuts) inspired
+  by Damir Sokolovsky's (@heydamir) 20 textured gradients.
+references:
+  - type: generic
+    authors:
+      - family-names: "Sokolovsky"
+        given-names: "Damir"
+        alias: "@heydamir"
+    title: "20 textured gradients for your next project"
+    year: 2026
+    url: "https://x.com/heydamir/status/2127852614994075657"
+    notes: "Original X post (December 2, 2026) providing the conceptual color-stop and surface-texture inspiration analyzed in this independent study."
